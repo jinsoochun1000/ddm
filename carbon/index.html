@@ -1,0 +1,2391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>서울특별시 동대문구 관내 관공서 라우트 인덱스 | 공식 포털 디렉토리</title>
+  <meta name="description" content="서울특별시 동대문구 관내 주요 관공서, 15개 동주민센터(구 용신동 분동 반영), 경찰·소방·사법, 세무·고용·공단, 구 산하 공공기관의 공식 홈페이지와 민원 경로를 한눈에 찾는 라우트 인덱스" />
+  <style>
+    :root {
+      --navy: #003668;
+      --navy-deep: #002549;
+      --blue: #005BAC;
+      --blue-dark: #004482;
+      --blue-tint: #EBF3FA;
+      --blue-border: #C5DCF2;
+      --bg: #F4F6F9;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --text: #1A202C;
+      --text-secondary: #4A5568;
+      --text-muted: #64748B;
+      --border: #D8E0EA;
+      --border-strong: #CBD5E1;
+      --success: #0F766E;
+      --success-bg: #ECFDF5;
+      --amber-bg: #FFFBEB;
+      --amber-border: #FDE68A;
+      --amber-text: #92400E;
+      --shadow-sm: 0 1px 3px rgba(0, 38, 77, 0.06), 0 1px 2px rgba(0, 38, 77, 0.04);
+      --shadow-md: 0 6px 18px rgba(0, 54, 104, 0.08), 0 2px 6px rgba(0, 54, 104, 0.04);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --focus-ring: 0 0 0 3px rgba(0, 91, 172, 0.35);
+      --font-sans: 'Pretendard Variable', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -100px;
+      z-index: 1000;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      text-decoration: none;
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top utility strip */
+    .gov-banner {
+      background: var(--navy-deep);
+      color: #E2E8F0;
+      font-size: 0.8125rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .gov-banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+
+    .gov-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+    }
+
+    .gov-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #60A5FA;
+      display: inline-block;
+    }
+
+    .gov-meta-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .gov-meta-links a {
+      color: #BFDBFE;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .gov-meta-links a:hover {
+      text-decoration: underline;
+      color: #FFFFFF;
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #00478A 60%, var(--blue) 100%);
+      color: #FFFFFF;
+      padding: 36px 0 42px;
+      box-shadow: 0 4px 16px rgba(0, 38, 77, 0.14);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      align-self: flex-start;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      color: #DBEAFE;
+      font-size: 0.98rem;
+      max-width: 760px;
+    }
+
+    /* Search Box */
+    .search-panel {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      backdrop-filter: blur(6px);
+    }
+
+    .search-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      box-shadow: 0 4px 14px rgba(0, 22, 46, 0.18);
+      border: 2px solid transparent;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input-wrap:focus-within {
+      border-color: #93C5FD;
+      box-shadow: 0 0 0 4px rgba(147, 197, 253, 0.35);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 16px;
+      color: var(--navy);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+    }
+
+    #agency-search {
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 15px 96px 15px 46px;
+      border-radius: var(--radius-md);
+    }
+
+    #agency-search:focus {
+      outline: none;
+    }
+
+    #agency-search::placeholder {
+      color: var(--text-muted);
+    }
+
+    /* Hide native search cancel icon for consistent custom clear button */
+    #agency-search::-webkit-search-cancel-button {
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .search-actions {
+      position: absolute;
+      right: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .kbd-hint {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 7px;
+      font-weight: 600;
+      user-select: none;
+    }
+
+    .clear-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: none;
+      background: #E2E8F0;
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 700;
+      transition: background 0.15s ease;
+    }
+
+    .clear-btn:hover {
+      background: #CBD5E1;
+    }
+
+    .clear-btn.visible {
+      display: inline-flex;
+    }
+
+    .keyword-chips {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chips-label {
+      font-size: 0.8125rem;
+      color: #DBEAFE;
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
+    .chip-btn {
+      background: rgba(255, 255, 255, 0.15);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .chip-btn:hover {
+      background: rgba(255, 255, 255, 0.28);
+      border-color: #FFFFFF;
+    }
+
+    .chip-btn.active {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    /* Main Content Layout */
+    main {
+      padding: 28px 0 56px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-title-group h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-desc {
+      margin: 4px 0 0;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    /* Featured Section */
+    .featured-section {
+      margin-bottom: 30px;
+    }
+
+    .featured-section.is-hidden {
+      display: none;
+    }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .featured-card {
+      background: var(--surface);
+      border: 1px solid var(--blue-border);
+      border-top: 3px solid var(--blue);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .featured-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .featured-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .featured-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-tint);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .featured-card h3 {
+      margin: 0;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .featured-summary {
+      margin: 5px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .featured-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-mini-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .btn-mini-primary:hover {
+      background: var(--blue);
+    }
+
+    .btn-mini-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-mini-secondary:hover {
+      background: var(--blue-tint);
+      border-color: var(--blue-border);
+      color: var(--navy);
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tablist {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+      padding-bottom: 2px;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background: var(--bg);
+      color: var(--navy);
+    }
+
+    .tab-btn[aria-selected="true"] {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+      box-shadow: 0 2px 6px rgba(0, 54, 104, 0.2);
+    }
+
+    .tab-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 22px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      background: #E2E8F0;
+      color: var(--text);
+    }
+
+    .tab-btn[aria-selected="true"] .tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    /* Status & Notice Bar */
+    .results-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .result-summary {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .result-summary strong {
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .reset-filter-btn {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--navy);
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .reset-filter-btn.visible {
+      display: inline-flex;
+    }
+
+    .reset-filter-btn:hover {
+      background: var(--blue-tint);
+      border-color: var(--blue);
+    }
+
+    .callout-banner {
+      display: none;
+      align-items: flex-start;
+      gap: 10px;
+      background: var(--amber-bg);
+      border: 1px solid var(--amber-border);
+      color: var(--amber-text);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .callout-banner.visible {
+      display: flex;
+    }
+
+    /* Agency Grid (Desktop 3 / Tablet 2 / Mobile 1) */
+    .agency-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .agency-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .agency-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--blue-border);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .badge-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cat-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      background: var(--blue-tint);
+      color: var(--navy);
+      border: 1px solid var(--blue-border);
+    }
+
+    .note-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: #F1F5F9;
+      color: var(--text-secondary);
+      border: 1px solid #E2E8F0;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      font-size: 0.76rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--blue-tint);
+      border-color: var(--blue);
+      color: var(--navy);
+    }
+
+    .copy-btn.copied {
+      background: var(--success-bg);
+      border-color: #6EE7B7;
+      color: var(--success);
+    }
+
+    .card-title-block h3 {
+      margin: 0 0 6px;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.35;
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .info-list {
+      list-style: none;
+      margin: 0;
+      padding: 12px 0;
+      border-top: 1px solid #EEF2F6;
+      border-bottom: 1px solid #EEF2F6;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.85rem;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      color: var(--text);
+    }
+
+    .info-icon {
+      flex-shrink: 0;
+      color: var(--blue);
+      margin-top: 2px;
+      display: flex;
+    }
+
+    .info-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    .tel-link {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .tel-link:hover {
+      text-decoration: underline;
+      color: var(--navy);
+    }
+
+    .domain-text {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      word-break: break-all;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    /* Police Sub-units Toggle */
+    .subunits-details {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 0.82rem;
+    }
+
+    .subunits-details summary {
+      font-weight: 700;
+      color: var(--navy);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .subunits-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .subunits-details summary::after {
+      content: '펼치기 ▾';
+      font-size: 0.75rem;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .subunits-details[open] summary::after {
+      content: '접기 ▴';
+    }
+
+    .subunits-list {
+      list-style: none;
+      margin: 10px 0 2px;
+      padding: 8px 0 0;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .subunit-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #EEF2F6;
+    }
+
+    .subunit-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .subunit-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .subunit-addr {
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+    }
+
+    /* Quick Links */
+    .quick-links-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .quick-links-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .quick-links-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .quick-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--navy);
+      font-size: 0.79rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .quick-link:hover {
+      background: var(--blue-tint);
+      border-color: var(--blue);
+    }
+
+    /* Main CTA Button */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    .visit-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .visit-btn:hover {
+      background: var(--navy);
+    }
+
+    /* Search Highlight */
+    mark.hl {
+      background: #FEF08A;
+      color: #1A202C;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    /* Empty State */
+    .empty-state {
+      display: none;
+      text-align: center;
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 48px 20px;
+      margin-top: 12px;
+    }
+
+    .empty-state.visible {
+      display: block;
+    }
+
+    .empty-state h3 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 1.15rem;
+    }
+
+    .empty-state p {
+      margin: 0 0 18px;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    .empty-reset-btn {
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .empty-reset-btn:hover {
+      background: var(--blue);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 10px 28px rgba(0, 38, 77, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 999;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 28px 0 36px;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 0 0 4px;
+    }
+
+    .footer-meta {
+      margin: 0;
+      color: var(--text-secondary);
+    }
+
+    .footer-helpline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .helpline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.82rem;
+    }
+
+    .helpline-pill:hover {
+      background: var(--blue-tint);
+      border-color: var(--blue);
+    }
+
+    .footer-disclaimer {
+      margin: 0;
+      padding-top: 12px;
+      border-top: 1px solid #EEF2F6;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+    }
+
+    /* Responsive Breakpoints: Tablet (2 cols) & Mobile (1 col) */
+    @media (max-width: 1023px) {
+      .featured-grid,
+      .agency-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 639px) {
+      .hero {
+        padding: 26px 0 30px;
+      }
+      .featured-grid,
+      .agency-grid {
+        grid-template-columns: 1fr;
+      }
+      .kbd-hint {
+        display: none;
+      }
+      #agency-search {
+        padding-right: 48px;
+        font-size: 0.95rem;
+      }
+      .agency-card {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문 바로가기</a>
+
+  <div class="gov-banner" role="region" aria-label="포털 안내">
+    <div class="container gov-banner-inner">
+      <div class="gov-badge">
+        <span class="gov-dot" aria-hidden="true"></span>
+        <span>서울특별시 동대문구 관내 공공기관 · 민원 라우트 인덱스</span>
+      </div>
+      <div class="gov-meta-links">
+        <a href="https://www.ddm.go.kr/www/index.do" target="_blank" rel="noopener noreferrer">동대문구청 누리집</a>
+        <a href="https://www.gov.kr/portal/main" target="_blank" rel="noopener noreferrer">정부24</a>
+        <a href="tel:02-120">다산콜센터 ☎ 120</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="hero-eyebrow">공식 도메인 검증 완료 · 구민·담당자 통합 디렉토리</span>
+        <h1>동대문구 관내 관공서 라우트 인덱스</h1>
+        <p class="hero-subtitle">
+          동대문구청·보건소·15개 동주민센터(구 용신동 분동 반영)·경찰·소방·세무·고용·공단·도서관 등 관내 주요 공공기관의 공식 홈페이지와 핵심 온라인 민원 경로를 한눈에 검색하고 바로 이동하세요.
+        </p>
+      </div>
+
+      <div class="search-panel" role="search" aria-label="관내 관공서 통합 검색">
+        <div class="search-input-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="agency-search"
+            autocomplete="off"
+            placeholder="기관명, 민원 업무(여권, 세금, 주차, 전입신고, 보건증), 동 이름, URL 검색..."
+            aria-label="관공서명, 민원 업무 키워드, 동 이름, URL 통합 검색"
+          />
+          <div class="search-actions">
+            <span class="kbd-hint" aria-hidden="true">/</span>
+            <button
+              type="button"
+              id="clear-search"
+              class="clear-btn"
+              aria-label="검색어 지우기"
+              title="검색어 지우기"
+            >✕</button>
+          </div>
+        </div>
+
+        <div class="keyword-chips" aria-label="자주 찾는 업무 키워드">
+          <span class="chips-label">추천 키워드:</span>
+          <button type="button" class="chip-btn" data-keyword="여권">#여권예약</button>
+          <button type="button" class="chip-btn" data-keyword="전입신고">#전입신고</button>
+          <button type="button" class="chip-btn" data-keyword="주차">#주차·거주자우선</button>
+          <button type="button" class="chip-btn" data-keyword="세금">#세금·증명</button>
+          <button type="button" class="chip-btn" data-keyword="보건증">#보건증</button>
+          <button type="button" class="chip-btn" data-keyword="실업급여">#실업급여</button>
+          <button type="button" class="chip-btn" data-keyword="도서관">#도서관</button>
+          <button type="button" class="chip-btn" data-keyword="용신동">#용신동(분동)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- 자주 찾는 관내 민원 바로가기 (6개 고정) -->
+    <section id="featured-section" class="featured-section" aria-labelledby="featured-heading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 id="featured-heading">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            자주 찾는 관내 민원 바로가기
+          </h2>
+          <p class="section-desc">구민 방문 및 민원 빈도가 가장 높은 핵심 6개 기관으로 바로 연결합니다.</p>
+        </div>
+      </div>
+      <div id="featured-grid" class="featured-grid"></div>
+    </section>
+
+    <!-- 카테고리 필터 탭 + 전체 디렉토리 -->
+    <section id="directory-section" aria-labelledby="directory-heading">
+      <div class="section-header">
+        <div class="section-title-group">
+          <h2 id="directory-heading">관내 기관별 전체 라우트 디렉토리</h2>
+          <p class="section-desc">분류 탭과 검색어로 필요한 기관의 공식 홈페이지, 세부 민원 경로, 대표 연락처를 찾아보세요.</p>
+        </div>
+      </div>
+
+      <nav class="filter-bar" aria-label="기관 분류 필터">
+        <div id="category-tabs" class="tablist" role="tablist" aria-label="관공서 카테고리"></div>
+      </nav>
+
+      <div id="dong-notice" class="callout-banner" role="note">
+        <span aria-hidden="true">ℹ️</span>
+        <div>
+          <strong>동대문구 동주민센터 안내:</strong> 기존 14개 행정동 중 <strong>용신동</strong>이 <strong>용두동</strong>과 <strong>신설동</strong>으로 분동되어 현재 총 <strong>15개 동주민센터</strong>가 운영되고 있습니다. ('용신동'으로 검색해도 용두동·신설동 주민센터를 바로 찾을 수 있습니다.)
+        </div>
+      </div>
+
+      <div class="results-toolbar">
+        <div id="result-summary" class="result-summary" aria-live="polite"></div>
+        <button type="button" id="reset-all-btn" class="reset-filter-btn">전체 초기화</button>
+      </div>
+
+      <div id="agency-grid" class="agency-grid"></div>
+
+      <div id="empty-state" class="empty-state" role="status">
+        <h3>검색 조건에 일치하는 관공서가 없습니다.</h3>
+        <p>다른 기관명, 업무 키워드(예: 여권, 전입신고, 세무, 주차), 또는 동 이름을 입력하거나 전체 보기로 돌아가 보세요.</p>
+        <button type="button" id="empty-reset-btn" class="empty-reset-btn">전체 목록 보기</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div>
+          <p class="footer-title">서울특별시 동대문구 관내 관공서 라우트 인덱스</p>
+          <p class="footer-meta">
+            데이터 수집·접속 검증 기준일: <strong>2026년 12월 16일</strong> · 수록 기관 <strong id="footer-total-count">35</strong>개 (관내 지구대·파출소 11개소 포함)
+          </p>
+        </div>
+        <div class="footer-helpline" aria-label="공공 민원 안내 대표번호">
+          <a href="tel:02-120" class="helpline-pill">서울 다산콜센터 ☎ 02-120</a>
+          <a href="tel:110" class="helpline-pill">정부민원안내콜센터 ☎ 110</a>
+          <a href="tel:02-2127-4114" class="helpline-pill">동대문구청 대표 ☎ 02-2127-4114</a>
+        </div>
+      </div>
+      <p class="footer-disclaimer">
+        ※ 실제 기관 개편 및 누리집 개편에 따라 일부 URL이나 담당 부서 연락처가 변경될 수 있습니다. 확인되지 않거나 개편된 세부 경로는 각 기관 공식 대표 홈페이지로 안내됩니다.
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    /**
+     * 동대문구 관내 관공서 라우트 인덱스 데이터 (2026-12-16 공식 도메인 및 세부 경로 검증 기준)
+     * 추후 기관 신설/개편 시 아래 agencyRoutes 배열만 수정하면 UI에 자동 반영됩니다.
+     */
+    const agencyRoutes = [
+      // 1. 자치구·의회 (3)
+      {
+        id: "ddm-office",
+        category: "district",
+        categoryLabel: "자치구·의회",
+        name: "동대문구청",
+        badgeNote: "본청",
+        address: "서울특별시 동대문구 천호대로 145 (용두동)",
+        phone: "02-2127-4114 (야간·당직 02-2127-4000)",
+        tel: "02-2127-4114",
+        url: "https://www.ddm.go.kr/www/index.do",
+        description: "동대문구 종합민원, 여권 발급·예약, 지방세, 자동차·부동산, 일자리센터 등 구정 전반 총괄",
+        featured: true,
+        featuredDesc: "여권 예약 · 종합민원 · 지방세 · 대형폐기물",
+        keywords: ["구청", "동대문구청", "종합민원", "여권", "여권접수예약", "지방세", "세금", "자동차등록", "부동산", "건축물대장", "무인민원발급기", "대형폐기물", "일자리센터", "조직도", "용두동"],
+        quickLinks: [
+          { label: "여권안내·접수예약", url: "https://www.ddm.go.kr/www/selectUserPasportResveList.do?key=24" },
+          { label: "종합민원실 안내", url: "https://www.ddm.go.kr/www/contents.do?key=5" },
+          { label: "조직도·부서안내", url: "https://www.ddm.go.kr/www/selectOrganizationChart.do?key=288" }
+        ]
+      },
+      {
+        id: "ddm-council",
+        category: "district",
+        categoryLabel: "자치구·의회",
+        name: "동대문구의회",
+        address: "서울특별시 동대문구 천호대로 145 (용두동, 동대문구의회)",
+        phone: "02-2127-5436",
+        tel: "02-2127-5436",
+        url: "https://council.ddm.go.kr",
+        description: "동대문구 조례 제·개정, 예산 심의, 구정 질문, 회의록 공개 및 의회 방청 안내",
+        featured: false,
+        keywords: ["구의회", "동대문구의회", "지방의회", "구의원", "회의록", "영상회의록", "방청신청", "조례", "의회사무국"],
+        quickLinks: [
+          { label: "현역의원 안내", url: "https://council.ddm.go.kr/kr/member/name.do" },
+          { label: "최근 회의록", url: "https://council.ddm.go.kr/kr/minutes/late.do" },
+          { label: "오시는 길", url: "https://council.ddm.go.kr/kr/locationCnts.do" }
+        ]
+      },
+      {
+        id: "ddm-health",
+        category: "district",
+        categoryLabel: "자치구·의회",
+        name: "동대문구 보건소",
+        address: "서울특별시 동대문구 천호대로 145 (용두동, 보건소)",
+        phone: "02-2127-5365",
+        tel: "02-2127-5365",
+        url: "https://www.ddm.go.kr/health/index.do",
+        description: "건강진단결과서(보건증) 발급, 국가예방접종, 건강검진, 골밀도검사 및 구강·한방 진료",
+        featured: true,
+        featuredDesc: "보건증(건강진단결과서) · 예방접종 · 건강검진",
+        keywords: ["보건소", "동대문구보건소", "보건증", "건강진단결과서", "제증명", "예방접종", "독감", "건강검진", "골밀도검사", "치과진료", "한방진료", "마음건강", "당번약국"],
+        quickLinks: [
+          { label: "제증명(보건증) 발급", url: "https://www.ddm.go.kr/health/contents.do?key=1186" },
+          { label: "예방접종 안내", url: "https://www.ddm.go.kr/health/contents.do?key=1230" },
+          { label: "보건소 오시는 길", url: "https://www.ddm.go.kr/health/contents.do?key=1182" }
+        ]
+      },
+
+      // 2. 동주민센터 (통합 1 + 15개 동주민센터 = 16)
+      {
+        id: "dong-portal",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "동주민센터 통합안내 (우리동네 한눈에 보기)",
+        badgeNote: "15개 동 총괄",
+        address: "서울특별시 동대문구 천호대로 145 (관내 15개 행정동 총괄 안내)",
+        phone: "02-2127-4114",
+        tel: "02-2127-4114",
+        url: "https://www.ddm.go.kr/www/contents.do?key=293",
+        description: "동대문구 15개 동주민센터 위치 지도, 관할 연락처, 전입신고·등초본 등 동 통합민원 안내",
+        featured: true,
+        featuredDesc: "전입신고 · 등초본 · 15개 동 위치/연락처 통합 조회",
+        keywords: ["동주민센터", "행정복지센터", "전입신고", "주민등록등본", "주민등록증", "인감증명서", "가족관계증명서", "자치회관", "복지상담", "용신동", "분동", "무인민원발급기"],
+        quickLinks: [
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" },
+          { label: "정부24 온라인 전입·발급", url: "https://www.gov.kr/portal/main" },
+          { label: "무인민원발급기 위치", url: "https://www.ddm.go.kr/www/contents.do?key=8" }
+        ]
+      },
+      {
+        id: "dong-yongdu",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "용두동 주민센터",
+        badgeNote: "구 용신동 분동",
+        address: "서울특별시 동대문구 천호대로27길 35 (용두동)",
+        phone: "02-2171-6022",
+        tel: "02-2171-6022",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=336&dongCode=dongCode03",
+        description: "용두동(구 용신동 분동) 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 운영",
+        featured: false,
+        keywords: ["용두동", "용두동주민센터", "용신동", "용신동주민센터", "분동", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=336&dongCode=dongCode03" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3118&searchDeptCode=30501340000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-sinseol",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "신설동 주민센터",
+        badgeNote: "구 용신동 분동",
+        address: "서울특별시 동대문구 천호대로 26, 신설동역자이르네 2층 (신설동)",
+        phone: "02-2171-6799",
+        tel: "02-2171-6799",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=3881&dongCode=dongCode15",
+        description: "신설동(구 용신동 분동) 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 운영",
+        featured: false,
+        keywords: ["신설동", "신설동주민센터", "용신동", "용신동주민센터", "분동", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=3881&dongCode=dongCode15" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3932&searchDeptCode=30501330000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-jegi",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "제기동 주민센터",
+        address: "서울특별시 동대문구 약령시로 71 (제기동)",
+        phone: "02-2171-6062",
+        tel: "02-2171-6062",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=416&dongCode=dongCode08",
+        description: "제기동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["제기동", "제기동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=416&dongCode=dongCode08" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3125&searchDeptCode=30501310000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-jeonnong1",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "전농1동 주민센터",
+        address: "서울특별시 동대문구 서울시립대로9길 21 (전농동)",
+        phone: "02-2171-6102",
+        tel: "02-2171-6102",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=432&dongCode=dongCode09",
+        description: "전농1동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["전농1동", "전농동", "전농1동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=432&dongCode=dongCode09" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3123&searchDeptCode=30500450000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-jeonnong2",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "전농2동 주민센터",
+        address: "서울특별시 동대문구 사가정로 137 (전농동)",
+        phone: "02-2171-6142",
+        tel: "02-2171-6142",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=448&dongCode=dongCode10",
+        description: "전농2동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["전농2동", "전농동", "전농2동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=448&dongCode=dongCode10" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3124&searchDeptCode=30500460000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-dapsimni1",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "답십리1동 주민센터",
+        address: "서울특별시 동대문구 사가정로 30 (답십리동)",
+        phone: "02-2171-6222",
+        tel: "02-2171-6222",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=304&dongCode=dongCode01",
+        description: "답십리1동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["답십리1동", "답십리동", "답십리1동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=304&dongCode=dongCode01" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3116&searchDeptCode=30500490000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-dapsimni2",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "답십리2동 주민센터",
+        address: "서울특별시 동대문구 한천로11길 18 (답십리동)",
+        phone: "02-2171-6242",
+        tel: "02-2171-6242",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=320&dongCode=dongCode02",
+        description: "답십리2동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["답십리2동", "답십리동", "답십리2동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=320&dongCode=dongCode02" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3117&searchDeptCode=30500500000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-jangan1",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "장안1동 주민센터",
+        address: "서울특별시 동대문구 한천로18길 52 (장안동)",
+        phone: "02-2171-6282",
+        tel: "02-2171-6282",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=384&dongCode=dongCode06",
+        description: "장안1동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["장안1동", "장안동", "장안1동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=384&dongCode=dongCode06" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3121&searchDeptCode=30500540000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-jangan2",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "장안2동 주민센터",
+        address: "서울특별시 동대문구 사가정로 230-1 (장안동)",
+        phone: "02-2171-6342",
+        tel: "02-2171-6342",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=400&dongCode=dongCode07",
+        description: "장안2동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["장안2동", "장안동", "장안2동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=400&dongCode=dongCode07" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3122&searchDeptCode=30500550000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-cheongnyangni",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "청량리동 주민센터",
+        address: "서울특별시 동대문구 왕산로 239, 4층 (청량리동)",
+        phone: "02-2171-6362",
+        tel: "02-2171-6362",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=464&dongCode=dongCode11",
+        description: "청량리동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["청량리동", "청량리동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=464&dongCode=dongCode11" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3126&searchDeptCode=30501190000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-hoegi",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "회기동 주민센터",
+        address: "서울특별시 동대문구 회기로25길 12-1 (회기동)",
+        phone: "02-2171-6402",
+        tel: "02-2171-6402",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=480&dongCode=dongCode12",
+        description: "회기동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["회기동", "회기동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=480&dongCode=dongCode12" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3127&searchDeptCode=30500600000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-hwigyeong1",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "휘경1동 주민센터",
+        address: "서울특별시 동대문구 외대역동로6길 3 (휘경동)",
+        phone: "02-2171-6431",
+        tel: "02-2171-6431",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=496&dongCode=dongCode13",
+        description: "휘경1동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["휘경1동", "휘경동", "휘경1동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=496&dongCode=dongCode13" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3128&searchDeptCode=30500610000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-hwigyeong2",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "휘경2동 주민센터",
+        address: "서울특별시 동대문구 한천로 329 (휘경동)",
+        phone: "02-2171-6442",
+        tel: "02-2171-6442",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=512&dongCode=dongCode14",
+        description: "휘경2동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["휘경2동", "휘경동", "휘경2동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=512&dongCode=dongCode14" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3129&searchDeptCode=30500620000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-imun1",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "이문1동 주민센터",
+        address: "서울특별시 동대문구 휘경로5길 10-3 (이문동)",
+        phone: "02-2171-6470",
+        tel: "02-2171-6470",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=352&dongCode=dongCode04",
+        description: "이문1동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["이문1동", "이문동", "이문1동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=352&dongCode=dongCode04" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3119&searchDeptCode=30500630000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+      {
+        id: "dong-imun2",
+        category: "dong",
+        categoryLabel: "동주민센터",
+        name: "이문2동 주민센터",
+        address: "서울특별시 동대문구 신이문로 27-5 (이문동)",
+        phone: "02-2171-6502",
+        tel: "02-2171-6502",
+        url: "https://www.ddm.go.kr/www/dongStoryView.do?key=368&dongCode=dongCode05",
+        description: "이문2동 관할 전입신고, 주민등록·인감 제증명, 복지상담 및 자치회관 프로그램 운영",
+        featured: false,
+        keywords: ["이문2동", "이문동", "이문2동주민센터", "전입신고", "주민등록", "등본", "인감", "복지", "대형폐기물", "자치회관"],
+        quickLinks: [
+          { label: "우리동 소식·안내", url: "https://www.ddm.go.kr/www/dongStoryView.do?key=368&dongCode=dongCode05" },
+          { label: "자치회관 프로그램", url: "https://www.ddm.go.kr/www/selectAutonomousWebList.do?key=3120&searchDeptCode=30500640000" },
+          { label: "동주민센터 민원안내", url: "https://www.ddm.go.kr/www/contents.do?key=295" }
+        ]
+      },
+
+      // 3. 치안·안전·사법 (5)
+      {
+        id: "ddm-police",
+        category: "safety",
+        categoryLabel: "치안·안전·사법",
+        name: "서울동대문경찰서",
+        badgeNote: "본서",
+        address: "서울특별시 동대문구 약령시로21길 29 (청량리동)",
+        phone: "02-961-4300 (민원실 02-961-4324 / 긴급 112)",
+        tel: "02-961-4324",
+        url: "https://www.smpa.go.kr/home/homeIndex.do?menuCode=ddm",
+        description: "동대문구 치안, 교통·운전면허 민원, 분실물·유실물, 집회신고 및 수사 민원 관할",
+        featured: true,
+        featuredDesc: "교통·운전면허 민원 · 범죄신고 · 관내 지구대/파출소",
+        keywords: ["경찰서", "서울동대문경찰서", "치안", "교통민원", "운전면허", "유실물", "분실물", "집회신고", "범죄경력회보서", "112", "청량리동"],
+        quickLinks: [
+          { label: "지구대·파출소 안내", url: "https://www.smpa.go.kr/user/nd96649.do" },
+          { label: "경찰민원24", url: "https://minwon24.police.go.kr" },
+          { label: "오시는 길", url: "https://www.smpa.go.kr/user/nd79107.do" }
+        ]
+      },
+      {
+        id: "ddm-police-stations",
+        category: "safety",
+        categoryLabel: "치안·안전·사법",
+        name: "서울동대문경찰서 관내 지구대·파출소 (11개소)",
+        badgeNote: "지구대 3 · 파출소 8",
+        address: "서울특별시 동대문구 관내 11개 지역경찰관서 (답십리·용신·이문 등)",
+        phone: "02-961-4301 (긴급신고 112)",
+        tel: "02-961-4301",
+        url: "https://www.smpa.go.kr/user/nd96649.do",
+        description: "동대문경찰서 소속 3개 지구대와 8개 파출소의 위치 및 직통 연락처 일괄 안내",
+        featured: false,
+        keywords: ["지구대", "파출소", "답십리지구대", "용신지구대", "이문지구대", "청량리파출소", "제기파출소", "전농1파출소", "전농2파출소", "장안1파출소", "장안2파출소", "휘경파출소", "회기파출소", "순찰", "치안"],
+        subUnits: [
+          { name: "답십리지구대", address: "동대문구 사가정로2길 9 (답십리동)", phone: "02-961-4301" },
+          { name: "용신지구대", address: "동대문구 청계천로 549 (용두동)", phone: "02-961-4302" },
+          { name: "이문지구대", address: "동대문구 한천로 402 (이문동)", phone: "02-961-4309" },
+          { name: "청량리파출소", address: "동대문구 약령시로21가길 9 (청량리동)", phone: "02-961-4303" },
+          { name: "제기파출소", address: "동대문구 약령시로17길 59-11 (제기동)", phone: "02-961-4304" },
+          { name: "전농1파출소", address: "동대문구 서울시립대로 56 (전농동)", phone: "02-961-4305" },
+          { name: "전농2파출소", address: "동대문구 전농로38다길 21 (전농동)", phone: "02-961-4306" },
+          { name: "장안1파출소", address: "동대문구 한천로20길 9 (장안동)", phone: "02-961-4307" },
+          { name: "장안2파출소", address: "동대문구 답십리로69길 100 (장안동)", phone: "02-961-4308" },
+          { name: "휘경파출소", address: "동대문구 한천로 266 (휘경동)", phone: "02-961-4310" },
+          { name: "회기파출소", address: "동대문구 회기로18길 2 (회기동)", phone: "02-961-4311" }
+        ],
+        quickLinks: [
+          { label: "관할 지구대·파출소 현황", url: "https://www.smpa.go.kr/user/nd96649.do" },
+          { label: "경찰민원24", url: "https://minwon24.police.go.kr" },
+          { label: "부서별 연락처", url: "https://www.smpa.go.kr/user/nd15021.do" }
+        ]
+      },
+      {
+        id: "ddm-fire",
+        category: "safety",
+        categoryLabel: "치안·안전·사법",
+        name: "동대문소방서",
+        address: "서울특별시 동대문구 장한로 34 (장안동)",
+        phone: "02-2212-0199 (긴급 119)",
+        tel: "02-2212-0199",
+        url: "https://fire.seoul.go.kr/station/dongdaemun",
+        description: "화재 예방·진압, 119 구급·구조, 다중이용업소 안전교육 및 소방시설 점검 민원 관할",
+        featured: false,
+        keywords: ["소방서", "동대문소방서", "119", "화재", "구급", "안전교육", "다중이용업소", "소방시설", "안전점검", "장안동"],
+        quickLinks: [
+          { label: "동대문소방서 메인", url: "https://fire.seoul.go.kr/station/dongdaemun" },
+          { label: "서울소방재난본부", url: "https://fire.seoul.go.kr" },
+          { label: "국민재난안전포털", url: "https://www.safekorea.go.kr" }
+        ]
+      },
+      {
+        id: "north-court",
+        category: "safety",
+        categoryLabel: "치안·안전·사법",
+        name: "서울북부지방법원",
+        badgeNote: "동대문구 관할 법원",
+        address: "서울특별시 도봉구 마들로 749 (도봉동)",
+        phone: "02-910-3114 (당직실 02-910-3800)",
+        tel: "02-910-3114",
+        url: "https://slbukbu.scourt.go.kr",
+        description: "동대문구 등 서울 동북권 관할 민·형사 재판, 법인·부동산 등기, 가족관계등록 및 공탁·경매 업무",
+        featured: false,
+        keywords: ["법원", "서울북부지방법원", "북부지방법원", "소송", "재판", "등기", "가족관계등록", "개명", "공탁", "경매", "사법"],
+        quickLinks: [
+          { label: "재판개정·법정안내", url: "https://slbukbu.scourt.go.kr/jibubmgr/trial/new/TrialList.work" },
+          { label: "조직 및 전화번호", url: "https://slbukbu.scourt.go.kr/dept_info/new/DeptInfoList.work" },
+          { label: "찾아오시는 길", url: "https://slbukbu.scourt.go.kr/info/location/new/LocationIframeAction.work" }
+        ]
+      },
+      {
+        id: "north-spo",
+        category: "safety",
+        categoryLabel: "치안·안전·사법",
+        name: "서울북부지방검찰청",
+        badgeNote: "동대문구 관할 검찰청",
+        address: "서울특별시 도봉구 마들로 747 (도봉동)",
+        phone: "02-3399-4609 (대표 1301)",
+        tel: "02-3399-4609",
+        url: "https://www.spo.go.kr/site/northseoul/main.do",
+        description: "동대문구 등 서울 동북권 형사 사건·민원, 벌과금 납부, 열람등사 및 제증명 안내",
+        featured: false,
+        keywords: ["검찰청", "서울북부지방검찰청", "북부지검", "사건조회", "고소", "고발", "벌과금", "형사사법포털", "제증명", "1301"],
+        quickLinks: [
+          { label: "민원사무 안내", url: "https://www.spo.go.kr/site/northseoul/01/10101010100002018102510.jsp" },
+          { label: "관할구역 안내", url: "https://www.spo.go.kr/site/northseoul/05/10504000000002018102506.jsp" },
+          { label: "찾아오시는 길", url: "https://www.spo.go.kr/site/northseoul/05/10505000000002018102506.jsp" }
+        ]
+      },
+
+      // 4. 세무·고용·우정·공단 (7)
+      {
+        id: "ddm-tax",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "동대문세무서",
+        address: "서울특별시 동대문구 약령시로 159 (청량리동)",
+        phone: "02-958-0200 (국세상담 126)",
+        tel: "02-958-0200",
+        url: "https://s.nts.go.kr/dongdaemun/main.do",
+        description: "사업자등록, 부가가치세·종합소득세·양도세 신고, 납세·소득 증명발급 등 국세 행정 관할",
+        featured: true,
+        featuredDesc: "국세 증명발급 · 사업자등록 · 부가세/소득세 · 홈택스",
+        keywords: ["세무서", "동대문세무서", "세금", "국세", "사업자등록", "납세증명서", "소득금액증명", "부가가치세", "종합소득세", "양도소득세", "연말정산", "홈택스", "청량리동"],
+        quickLinks: [
+          { label: "국세청 홈택스(증명발급)", url: "https://hometax.go.kr" },
+          { label: "조직과 기능", url: "https://s.nts.go.kr/dongdaemun/ad/tsm/bassInfo.do?mi=4668" },
+          { label: "찾아오시는 길", url: "https://s.nts.go.kr/dongdaemun/ad/tsm/lcInfo.do?mi=4669" }
+        ]
+      },
+      {
+        id: "seoul-workplus",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "서울고용복지+센터 (서울지방고용노동청)",
+        badgeNote: "동대문구 관할 고용센터",
+        address: "서울특별시 중구 삼일대로 363, 장교빌딩 1~4층 (장교동)",
+        phone: "02-2004-7301 (고용상담 1350)",
+        tel: "02-2004-7301",
+        url: "https://www.workplus.go.kr",
+        description: "동대문구 구민 실업급여·국민취업지원제도·내일배움카드 및 관내 사업장 노무·근로감독 관할",
+        featured: false,
+        keywords: ["고용센터", "서울고용복지플러스센터", "고용복지+센터", "서울지방고용노동청", "실업급여", "구직급여", "국민취업지원제도", "내일배움카드", "고용24", "임금체불", "근로감독", "취업"],
+        quickLinks: [
+          { label: "서울지방고용노동청", url: "https://www.moel.go.kr/local/seoul/index.do" },
+          { label: "고용24 (실업급여·취업)", url: "https://www.work24.go.kr" },
+          { label: "노동포털 (근로·노무민원)", url: "https://labor.moel.go.kr/main/main.do" }
+        ]
+      },
+      {
+        id: "seoul-dongbu-moel",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "서울동부고용노동지청",
+        badgeNote: "인접 동부권(성동·광진 등) 관할",
+        address: "서울특별시 송파구 중대로 135 (가락동)",
+        phone: "02-403-0009 (고객상담 1350)",
+        tel: "02-403-0009",
+        url: "https://www.moel.go.kr/local/seouldongbu/index.do",
+        description: "성동·광진·송파·강동구 관할 지청입니다. (※ 동대문구 소재 사업장·실업급여는 '서울지방고용노동청·서울고용복지+센터' 관할)",
+        featured: false,
+        keywords: ["서울동부고용노동지청", "동부고용센터", "고용노동부", "근로감독", "산업안전", "고용24", "실업급여"],
+        quickLinks: [
+          { label: "서울동부지청 메인", url: "https://www.moel.go.kr/local/seouldongbu/index.do" },
+          { label: "고용24 통합포털", url: "https://www.work24.go.kr" },
+          { label: "고용복지+센터 찾기", url: "https://www.workplus.go.kr" }
+        ]
+      },
+      {
+        id: "ddm-post",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "서울동대문우체국",
+        address: "서울특별시 동대문구 천호대로 4 (신설동)",
+        phone: "02-2210-3703 (우편콜센터 1588-1300)",
+        tel: "02-2210-3703",
+        url: "https://www.koreapost.go.kr/se/130/",
+        description: "등기·택배·소포·국제우편(EMS) 발송 및 우체국 예금·보험 등 우정 종합 서비스 제공",
+        featured: false,
+        keywords: ["우체국", "서울동대문우체국", "우편", "등기", "택배", "소포", "국제우편", "EMS", "우체국예금", "우체국보험", "우편번호", "신설동"],
+        quickLinks: [
+          { label: "동대문우체국 안내", url: "https://www.koreapost.go.kr/se/130/" },
+          { label: "인터넷우체국(택배·등기)", url: "https://www.epost.go.kr" },
+          { label: "우정사업본부", url: "https://www.koreapost.go.kr" }
+        ]
+      },
+      {
+        id: "ddm-nhis",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "국민건강보험공단 동대문지사",
+        address: "서울특별시 동대문구 천호대로 405, 동보빌딩 6·7·9층 (장안동)",
+        phone: "1577-1000",
+        tel: "1577-1000",
+        url: "https://www.nhis.or.kr",
+        description: "건강보험 자격득실확인서, 보험료 납부·조정, 건강검진, 노인장기요양보험 업무 관할",
+        featured: false,
+        keywords: ["건강보험", "국민건강보험공단", "건보", "자격득실확인서", "보험료납부", "건강검진", "노인장기요양보험", "의료급여", "환급금", "장안동", "장한평역"],
+        quickLinks: [
+          { label: "국민건강보험 메인", url: "https://www.nhis.or.kr" },
+          { label: "4대사회보험 정보연계센터", url: "https://www.4insure.or.kr" }
+        ]
+      },
+      {
+        id: "ddm-nps",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "국민연금공단 동대문중랑지사",
+        badgeNote: "동대문·중랑 관할",
+        address: "서울특별시 동대문구 왕산로 6, 경복빌딩 6층 (신설동)",
+        phone: "02-920-0511 (콜센터 1355)",
+        tel: "02-920-0511",
+        url: "https://www.nps.or.kr",
+        description: "국민연금 가입내역·가입증명서 발급, 노령·장애·유족연금 청구 및 추납 상담 관할",
+        featured: false,
+        keywords: ["국민연금", "국민연금공단", "노령연금", "가입증명서", "연금조회", "추납", "장애연금", "유족연금", "기초연금", "신설동", "1355"],
+        quickLinks: [
+          { label: "국민연금공단 공식 포털", url: "https://www.nps.or.kr" },
+          { label: "내연금·전자민원 바로가기", url: "https://www.nps.or.kr/gate.do" }
+        ]
+      },
+      {
+        id: "ddm-kepco",
+        category: "tax-welfare",
+        categoryLabel: "세무·고용·우정·공단",
+        name: "한국전력공사 동대문중랑지사",
+        badgeNote: "동대문·중랑 관할",
+        address: "서울특별시 중랑구 동일로 862 (묵동)",
+        phone: "02-970-4222 (전기상담 123)",
+        tel: "02-970-4222",
+        url: "https://online.kepco.co.kr",
+        description: "전기사용 신청, 이사 요금 정산, 명의변경, 복지할인 및 정전·고장 신고 관할",
+        featured: false,
+        keywords: ["한전", "한국전력", "한국전력공사", "전기요금", "전기고장", "정전신고", "명의변경", "이사정산", "복지할인", "한전ON", "123"],
+        quickLinks: [
+          { label: "한전ON (요금·민원신청)", url: "https://online.kepco.co.kr" },
+          { label: "한전 사이버지점", url: "https://cyber.kepco.co.kr" }
+        ]
+      },
+
+      // 5. 구 산하 공단·재단·교육 (4)
+      {
+        id: "ddm-dfmc",
+        category: "public-edu",
+        categoryLabel: "구 산하 공단·재단·교육",
+        name: "동대문구시설관리공단",
+        address: "서울특별시 동대문구 무학로 89, 동대문구민행복센터 4층 (용두동)",
+        phone: "02-2247-9659",
+        tel: "02-2247-9659",
+        url: "https://www.dfmc.kr",
+        description: "거주자우선주차·공영주차장, 동대문구민체육센터·이문체육문화센터 수강 및 시설 대관",
+        featured: true,
+        featuredDesc: "거주자우선주차 · 공영주차장 · 구민체육센터 수강",
+        keywords: ["시설관리공단", "동대문구시설관리공단", "주차", "거주자우선주차", "공영주차장", "방문주차", "동대문구민체육센터", "이문체육문화센터", "동대문구체육관", "수영장", "헬스", "대관"],
+        quickLinks: [
+          { label: "통합주차포털 (거주자·공영)", url: "https://park.dfmc.kr" },
+          { label: "체육·문화시설 수강신청", url: "https://www.dfmc.kr:8443/course/sports/fmcs/1" },
+          { label: "공영주차장 현황", url: "https://park.dfmc.kr/ASPX/public_parking/current_situation.aspx" }
+        ]
+      },
+      {
+        id: "ddm-culture",
+        category: "public-edu",
+        categoryLabel: "구 산하 공단·재단·교육",
+        name: "동대문문화재단",
+        address: "서울특별시 동대문구 무학로44길 38 (제기동, 선농단역사문화관)",
+        phone: "02-3291-5515",
+        tel: "02-3291-5515",
+        url: "https://ddmac.or.kr",
+        description: "동대문구 지역 문화예술 진흥, 축제·공연·전시 기획, 선농단역사문화관 및 도서관 운영 지원",
+        featured: false,
+        keywords: ["문화재단", "동대문문화재단", "공연", "전시", "축제", "문화예술", "선농단역사문화관", "답십리영화미디어아트센터", "대관", "제기동"],
+        quickLinks: [
+          { label: "조직도", url: "https://ddmac.or.kr/sub01/sub04.php" },
+          { label: "오시는 길", url: "https://ddmac.or.kr/sub01/sub07.php" },
+          { label: "답십리영화미디어아트센터", url: "https://dsnfilmart.or.kr/" }
+        ]
+      },
+      {
+        id: "dongbu-edu",
+        category: "public-edu",
+        categoryLabel: "구 산하 공단·재단·교육",
+        name: "서울특별시동부교육지원청",
+        badgeNote: "동대문·중랑 교육관할",
+        address: "서울특별시 동대문구 전농로 168 (전농동)",
+        phone: "02-2210-1201 (서울교육콜센터 02-1396)",
+        tel: "02-2210-1201",
+        url: "https://dbedu.sen.go.kr",
+        description: "동대문·중랑구 초·중학교 취학·전학 배정, 학원·교습소 등록, 교육 제증명 및 평생교육 민원",
+        featured: false,
+        keywords: ["교육지원청", "동부교육지원청", "서울특별시동부교육지원청", "초등학교", "중학교", "전학", "입학", "학원설립", "교습소", "검정고시", "졸업증명서", "나이스", "전농동"],
+        quickLinks: [
+          { label: "민원업무 안내", url: "https://dbedu.sen.go.kr/CMS/civilapp/civilapp01/civilapp0102/civilapp010201/index.html" },
+          { label: "중학교 전학 안내", url: "https://dbedu.sen.go.kr/CMS/civilapp/civilapp02/civilapp0201/civilapp020101/index.html" },
+          { label: "동부조직도", url: "https://dbedu.sen.go.kr/FUS/DE/DEV11.do?first=1" }
+        ]
+      },
+      {
+        id: "ddm-library",
+        category: "public-edu",
+        categoryLabel: "구 산하 공단·재단·교육",
+        name: "동대문구립도서관 통합 포털",
+        badgeNote: "대표관: 정보화도서관",
+        address: "서울특별시 동대문구 회기로10길 60 (청량리동, 동대문구정보화도서관 외)",
+        phone: "02-960-1959 (답십리도서관 02-982-1959)",
+        tel: "02-960-1959",
+        url: "https://www.l4d.or.kr/intro/index.do",
+        description: "동대문구정보화·답십리·배봉산숲속·책마당·휘경행복 등 관내 구립 공공·작은도서관 통합 안내",
+        featured: false,
+        keywords: ["도서관", "구립도서관", "동대문구립도서관", "정보화도서관", "답십리도서관", "배봉산숲속도서관", "책마당도서관", "휘경행복도서관", "현진건기념도서관", "어린이도서관", "작은도서관", "도서대출", "희망도서", "열람실"],
+        quickLinks: [
+          { label: "관내 공공도서관 현황", url: "https://www.l4d.or.kr/intro/menu/10063/program/30025/libInfoList.do" },
+          { label: "대출·반납·예약 안내", url: "https://www.l4d.or.kr/intro/menu/10086/contents/40008/contents.do?searchSiteCd=info" },
+          { label: "동대문구 작은도서관", url: "https://www.l4d.or.kr/small/index.do" }
+        ]
+      }
+    ];
+
+    const CATEGORY_META = [
+      { key: "all", label: "전체 보기" },
+      { key: "district", label: "자치구·의회" },
+      { key: "dong", label: "동주민센터" },
+      { key: "safety", label: "치안·안전·사법" },
+      { key: "tax-welfare", label: "세무·고용·우정·공단" },
+      { key: "public-edu", label: "구 산하 공단·재단·교육" }
+    ];
+
+    const state = {
+      activeCategory: "all",
+      query: ""
+    };
+
+    const el = {
+      searchInput: document.getElementById("agency-search"),
+      clearBtn: document.getElementById("clear-search"),
+      chips: Array.from(document.querySelectorAll(".chip-btn")),
+      featuredSection: document.getElementById("featured-section"),
+      featuredGrid: document.getElementById("featured-grid"),
+      tabsContainer: document.getElementById("category-tabs"),
+      dongNotice: document.getElementById("dong-notice"),
+      resultSummary: document.getElementById("result-summary"),
+      resetAllBtn: document.getElementById("reset-all-btn"),
+      agencyGrid: document.getElementById("agency-grid"),
+      emptyState: document.getElementById("empty-state"),
+      emptyResetBtn: document.getElementById("empty-reset-btn"),
+      footerTotalCount: document.getElementById("footer-total-count"),
+      toast: document.getElementById("toast")
+    };
+
+    let toastTimer = null;
+
+    function escapeHtml(value) {
+      return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function escapeRegExp(str) {
+      return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function highlightText(text, query) {
+      const safe = escapeHtml(text);
+      const q = query.trim();
+      if (!q) return safe;
+      const tokens = q.split(/\s+/).filter(Boolean).map(escapeRegExp);
+      if (!tokens.length) return safe;
+      const regex = new RegExp("(" + tokens.join("|") + ")", "gi");
+      return safe.replace(regex, '<mark class="hl">$1</mark>');
+    }
+
+    function normalizeForSearch(str) {
+      return String(str || "").toLowerCase().replace(/\s+/g, "");
+    }
+
+    function matchesQuery(agency, rawQuery) {
+      const trimmed = rawQuery.trim();
+      if (!trimmed) return true;
+      const tokens = trimmed.split(/\s+/).filter(Boolean);
+
+      const subUnitText = (agency.subUnits || [])
+        .map((u) => `${u.name} ${u.address} ${u.phone}`)
+        .join(" ");
+      const quickLinkText = (agency.quickLinks || [])
+        .map((l) => `${l.label} ${l.url}`)
+        .join(" ");
+
+      const haystackRaw = [
+        agency.name,
+        agency.categoryLabel,
+        agency.badgeNote || "",
+        agency.address,
+        agency.phone,
+        agency.url,
+        agency.description,
+        (agency.keywords || []).join(" "),
+        subUnitText,
+        quickLinkText
+      ].join(" ").toLowerCase();
+
+      const haystackCompact = haystackRaw.replace(/\s+/g, "");
+
+      return tokens.every((token) => {
+        const t = token.toLowerCase();
+        const tCompact = normalizeForSearch(t);
+        return haystackRaw.includes(t) || haystackCompact.includes(tCompact);
+      });
+    }
+
+    function showToast(message) {
+      el.toast.textContent = message;
+      el.toast.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.toast.classList.remove("show");
+      }, 2600);
+    }
+
+    function copyUrlToClipboard(url, agencyName, triggerBtn) {
+      const finishCopy = (ok) => {
+        if (ok) {
+          showToast(`✓ [${agencyName}] 공식 URL이 클립보드에 복사되었습니다.`);
+          if (triggerBtn) {
+            const originalHtml = triggerBtn.dataset.origHtml || triggerBtn.innerHTML;
+            triggerBtn.dataset.origHtml = originalHtml;
+            triggerBtn.classList.add("copied");
+            triggerBtn.textContent = "복사됨 ✓";
+            setTimeout(() => {
+              triggerBtn.classList.remove("copied");
+              triggerBtn.innerHTML = originalHtml;
+            }, 1800);
+          }
+        } else {
+          showToast("클립보드 복사에 실패했습니다. 브라우저 주소를 직접 복사해 주세요.");
+        }
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(() => finishCopy(true)).catch(() => {
+          finishCopy(fallbackCopyText(url));
+        });
+      } else {
+        finishCopy(fallbackCopyText(url));
+      }
+    }
+
+    function fallbackCopyText(text) {
+      const textarea = document.createElement("textarea");
+      textarea.value = text;
+      textarea.setAttribute("readonly", "");
+      textarea.style.position = "fixed";
+      textarea.style.top = "-9999px";
+      textarea.style.left = "-9999px";
+      document.body.appendChild(textarea);
+      textarea.select();
+      let copied = false;
+      try {
+        copied = document.execCommand("copy");
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+      return copied;
+    }
+
+    function externalLinkIcon() {
+      return '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>';
+    }
+
+    function renderFeatured() {
+      const featuredAgencies = agencyRoutes.filter((item) => item.featured);
+      el.featuredGrid.innerHTML = featuredAgencies.map((item) => {
+        const firstQuick = item.quickLinks && item.quickLinks[0];
+        return `
+          <article class="featured-card">
+            <div>
+              <div class="featured-card-top">
+                <div>
+                  <span class="featured-badge">${escapeHtml(item.categoryLabel)}</span>
+                  <h3>${escapeHtml(item.name)}</h3>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy-url="${escapeHtml(item.url)}"
+                  data-copy-name="${escapeHtml(item.name)}"
+                  aria-label="${escapeHtml(item.name)} 공식 홈페이지 URL 복사"
+                  title="URL 복사"
+                >URL 복사</button>
+              </div>
+              <p class="featured-summary">${escapeHtml(item.featuredDesc || item.description)}</p>
+            </div>
+            <div class="featured-actions">
+              <a
+                href="${escapeHtml(item.url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-mini-primary"
+                aria-label="${escapeHtml(item.name)} 공식 홈페이지 새 창으로 열기"
+              >
+                공식 홈페이지 ${externalLinkIcon()}
+              </a>
+              ${firstQuick ? `
+                <a
+                  href="${escapeHtml(firstQuick.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-mini-secondary"
+                >${escapeHtml(firstQuick.label)}</a>
+              ` : ""}
+              <a
+                href="tel:${escapeHtml(item.tel)}"
+                class="btn-mini-secondary"
+                aria-label="${escapeHtml(item.name)} 대표전화 ${escapeHtml(item.tel)} 연결"
+              >☎ ${escapeHtml(item.tel)}</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderTabs() {
+      const queryMatched = agencyRoutes.filter((item) => matchesQuery(item, state.query));
+      el.tabsContainer.innerHTML = CATEGORY_META.map((cat) => {
+        const count = cat.key === "all"
+          ? queryMatched.length
+          : queryMatched.filter((item) => item.category === cat.key).length;
+        const selected = state.activeCategory === cat.key;
+        return `
+          <button
+            type="button"
+            role="tab"
+            id="tab-${cat.key}"
+            class="tab-btn"
+            data-category="${cat.key}"
+            aria-selected="${selected ? "true" : "false"}"
+            tabindex="${selected ? "0" : "-1"}"
+          >
+            <span>${escapeHtml(cat.label)}</span>
+            <span class="tab-count">${count}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderAgencyCards() {
+      const query = state.query.trim();
+      const filtered = agencyRoutes.filter((item) => {
+        const catMatch = state.activeCategory === "all" || item.category === state.activeCategory;
+        return catMatch && matchesQuery(item, query);
+      });
+
+      // Toggle featured section visibility only when idle (no search query and 'all' tab)
+      const isFiltered = query.length > 0 || state.activeCategory !== "all";
+      el.featuredSection.classList.toggle("is-hidden", query.length > 0);
+      el.clearBtn.classList.toggle("visible", query.length > 0);
+      el.resetAllBtn.classList.toggle("visible", isFiltered);
+
+      // Show dong split notice on dong tab or when searching for 용신동/분동
+      const showDongNotice = state.activeCategory === "dong" || /용신|분동|용두|신설/.test(query);
+      el.dongNotice.classList.toggle("visible", showDongNotice);
+
+      // Update keyword chips active state
+      el.chips.forEach((btn) => {
+        const kw = btn.dataset.keyword || "";
+        btn.classList.toggle("active", query.toLowerCase() === kw.toLowerCase());
+      });
+
+      const activeMeta = CATEGORY_META.find((c) => c.key === state.activeCategory);
+      const catText = activeMeta ? activeMeta.label : "전체 보기";
+      el.resultSummary.innerHTML = query
+        ? `<strong>"${escapeHtml(query)}"</strong> 검색 결과 (<strong>${catText}</strong>) · 총 <strong>${filtered.length}</strong>개 기관`
+        : `<strong>${catText}</strong> · 총 <strong>${filtered.length}</strong>개 기관`;
+
+      if (filtered.length === 0) {
+        el.agencyGrid.innerHTML = "";
+        el.emptyState.classList.add("visible");
+        return;
+      }
+
+      el.emptyState.classList.remove("visible");
+
+      el.agencyGrid.innerHTML = filtered.map((item) => {
+        const qLower = normalizeForSearch(query);
+        const subUnitMatched = Boolean(
+          query && item.subUnits && item.subUnits.some((u) =>
+            normalizeForSearch(`${u.name} ${u.address} ${u.phone}`).includes(qLower)
+          )
+        );
+
+        const subUnitsHtml = item.subUnits ? `
+          <details class="subunits-details"${subUnitMatched ? " open" : ""}>
+            <summary>관내 지구대·파출소 ${item.subUnits.length}개소 주소·연락처</summary>
+            <ul class="subunits-list">
+              ${item.subUnits.map((u) => `
+                <li class="subunit-item">
+                  <div class="subunit-head">
+                    <span>${highlightText(u.name, query)}</span>
+                    <a href="tel:${escapeHtml(u.phone)}" class="tel-link" aria-label="${escapeHtml(u.name)} 전화 ${escapeHtml(u.phone)} 연결">${highlightText(u.phone, query)}</a>
+                  </div>
+                  <span class="subunit-addr">${highlightText(u.address, query)}</span>
+                </li>
+              `).join("")}
+            </ul>
+          </details>
+        ` : "";
+
+        const quickLinksHtml = (item.quickLinks && item.quickLinks.length) ? `
+          <div class="quick-links-block">
+            <span class="quick-links-title">핵심 세부 민원 라우트</span>
+            <div class="quick-links-list">
+              ${item.quickLinks.map((ql) => `
+                <a
+                  href="${escapeHtml(ql.url)}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="quick-link"
+                  aria-label="${escapeHtml(item.name)} - ${escapeHtml(ql.label)} 새 창 열기"
+                >
+                  <span>${escapeHtml(ql.label)}</span>
+                  ${externalLinkIcon()}
+                </a>
+              `).join("")}
+            </div>
+          </div>
+        ` : "";
+
+        return `
+          <article class="agency-card" data-id="${escapeHtml(item.id)}">
+            <div>
+              <div class="card-top">
+                <div class="badge-group">
+                  <span class="cat-badge">${escapeHtml(item.categoryLabel)}</span>
+                  ${item.badgeNote ? `<span class="note-badge">${highlightText(item.badgeNote, query)}</span>` : ""}
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy-url="${escapeHtml(item.url)}"
+                  data-copy-name="${escapeHtml(item.name)}"
+                  aria-label="${escapeHtml(item.name)} 공식 홈페이지 URL 복사"
+                  title="공식 홈페이지 URL 복사"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  URL 복사
+                </button>
+              </div>
+
+              <div class="card-title-block" style="margin-top: 10px;">
+                <h3>${highlightText(item.name, query)}</h3>
+                <p class="card-desc">${highlightText(item.description, query)}</p>
+              </div>
+            </div>
+
+            <ul class="info-list">
+              <li class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </span>
+                <span class="info-label">주소:</span>
+                <span>${highlightText(item.address, query)}</span>
+              </li>
+              <li class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </span>
+                <span class="info-label">대표 전화번호:</span>
+                <a
+                  href="tel:${escapeHtml(item.tel)}"
+                  class="tel-link"
+                  aria-label="${escapeHtml(item.name)} 대표전화 ${escapeHtml(item.tel)} 전화 걸기"
+                >${highlightText(item.phone, query)}</a>
+              </li>
+              <li class="info-row">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                  </svg>
+                </span>
+                <span class="info-label">공식 홈페이지 주소:</span>
+                <span class="domain-text">${highlightText(item.url, query)}</span>
+              </li>
+            </ul>
+
+            ${subUnitsHtml}
+            ${quickLinksHtml}
+
+            <div class="card-footer">
+              <a
+                href="${escapeHtml(item.url)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="visit-btn"
+                aria-label="${escapeHtml(item.name)} 공식 홈페이지 바로가기 (새 창)"
+              >
+                <span>공식 홈페이지 바로가기</span>
+                ${externalLinkIcon()}
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function updateView() {
+      renderTabs();
+      renderAgencyCards();
+    }
+
+    function resetAll() {
+      state.activeCategory = "all";
+      state.query = "";
+      el.searchInput.value = "";
+      updateView();
+      el.searchInput.focus();
+    }
+
+    function initEvents() {
+      el.searchInput.addEventListener("input", (e) => {
+        state.query = e.target.value;
+        updateView();
+      });
+
+      el.clearBtn.addEventListener("click", () => {
+        state.query = "";
+        el.searchInput.value = "";
+        updateView();
+        el.searchInput.focus();
+      });
+
+      el.resetAllBtn.addEventListener("click", resetAll);
+      el.emptyResetBtn.addEventListener("click", resetAll);
+
+      el.chips.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const kw = btn.dataset.keyword || "";
+          if (state.query.trim().toLowerCase() === kw.toLowerCase()) {
+            state.query = "";
+            el.searchInput.value = "";
+          } else {
+            state.query = kw;
+            el.searchInput.value = kw;
+            state.activeCategory = "all";
+          }
+          updateView();
+        });
+      });
+
+      // Tab selection + WAI-ARIA arrow key navigation
+      el.tabsContainer.addEventListener("click", (e) => {
+        const tab = e.target.closest('[role="tab"]');
+        if (!tab) return;
+        state.activeCategory = tab.dataset.category;
+        updateView();
+      });
+
+      el.tabsContainer.addEventListener("keydown", (e) => {
+        const tabs = Array.from(el.tabsContainer.querySelectorAll('[role="tab"]'));
+        const currentIndex = tabs.indexOf(document.activeElement);
+        if (currentIndex === -1) return;
+
+        let nextIndex = null;
+        if (e.key === "ArrowRight") nextIndex = (currentIndex + 1) % tabs.length;
+        else if (e.key === "ArrowLeft") nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+        else if (e.key === "Home") nextIndex = 0;
+        else if (e.key === "End") nextIndex = tabs.length - 1;
+
+        if (nextIndex !== null) {
+          e.preventDefault();
+          const targetTab = tabs[nextIndex];
+          state.activeCategory = targetTab.dataset.category;
+          updateView();
+          const refreshedTab = el.tabsContainer.querySelector(`#${targetTab.id}`);
+          if (refreshedTab) refreshedTab.focus();
+        }
+      });
+
+      // Event delegation for URL copy buttons across featured and main grids
+      document.addEventListener("click", (e) => {
+        const copyBtn = e.target.closest("[data-copy-url]");
+        if (!copyBtn) return;
+        copyUrlToClipboard(copyBtn.dataset.copyUrl, copyBtn.dataset.copyName, copyBtn);
+      });
+
+      // Global shortcut '/' or Ctrl/Cmd + K to focus search bar
+      document.addEventListener("keydown", (e) => {
+        const tag = (document.activeElement && document.activeElement.tagName || "").toLowerCase();
+        const isTyping = tag === "input" || tag === "textarea";
+        if ((e.key === "/" && !isTyping) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
+          e.preventDefault();
+          el.searchInput.focus();
+          el.searchInput.select();
+        } else if (e.key === "Escape" && document.activeElement === el.searchInput && state.query) {
+          state.query = "";
+          el.searchInput.value = "";
+          updateView();
+        }
+      });
+    }
+
+    function init() {
+      el.footerTotalCount.textContent = String(agencyRoutes.length);
+      renderFeatured();
+      updateView();
+      initEvents();
+    }
+
+    init();
+  </script>
+</body>
+</html>
