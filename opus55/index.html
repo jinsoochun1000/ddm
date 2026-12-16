@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="동대문구 구청·보건소·구의회·동주민센터·유관기관 공식 홈페이지 링크를 모은 비공식 바로가기 페이지">
+  <meta name="color-scheme" content="light dark">
+  <title>동대문구 관공서 바로가기 (비공식)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>동대문구 관공서 바로가기</h1>
+      <p class="subtitle">구청·동주민센터·유관기관 공식 홈페이지 모음</p>
+      <p class="unofficial">비공식 개인 제작 페이지</p>
+    </div>
+  </header>
+
+  <div class="container controls">
+    <div class="search" role="search">
+      <label for="search-input" class="search-label">기관 검색</label>
+      <div class="search-box">
+        <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+               placeholder="기관 이름, 설명, 키워드 (초성 가능: ㅂㄱㅅ)"
+               aria-describedby="search-hint">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+      <p id="search-hint" class="search-hint">단축키: <kbd>/</kbd> 검색창 이동, <kbd>Esc</kbd> 검색어 지우기</p>
+    </div>
+
+    <nav aria-label="기관 분류">
+      <div id="tablist" class="tabs" role="tablist" aria-label="기관 분류 탭"></div>
+    </nav>
+  </div>
+
+  <main id="main" class="container" tabindex="-1">
+    <p id="status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+    <section id="favorites" class="favorites" aria-labelledby="favorites-title" hidden>
+      <h2 id="favorites-title" class="section-title">★ 즐겨찾기</h2>
+      <div id="favorites-list" class="grid"></div>
+    </section>
+
+    <div id="panel" role="tabpanel" tabindex="-1"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>이 페이지는 개인이 만든 비공식 링크 모음입니다. 정확한 정보는 각 기관 공식 홈페이지에서 확인하세요.</p>
+      <p>데이터 최종 점검일: <time datetime="2026-12-16">2026-12-16</time></p>
+    </div>
+  </footer>
+
+  <script src="routes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

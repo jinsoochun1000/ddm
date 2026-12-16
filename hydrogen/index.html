@@ -1,0 +1,2136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>동대문구청 홈페이지 라우트 인덱스 | 서울특별시 동대문구</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --navy-900: #092647;
+      --navy-800: #0F3B6C;
+      --navy-700: #164D8A;
+      --blue-600: #1E6FD9;
+      --blue-500: #2D7FE8;
+      --blue-100: #E8F1FC;
+      --blue-50: #F3F8FE;
+
+      --bg-page: #F4F6F9;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F8FAFC;
+
+      --text-primary: #111827;
+      --text-secondary: #4B5563;
+      --text-muted: #6B7280;
+
+      --border-default: #DCE3EC;
+      --border-strong: #CBD5E1;
+
+      --status-normal-bg: #ECFDF3;
+      --status-normal-text: #067647;
+      --status-normal-border: #ABEFC6;
+
+      --status-wip-bg: #FFFAEB;
+      --status-wip-text: #B54708;
+      --status-wip-border: #FEDF89;
+
+      --status-ext-bg: #EEF4FF;
+      --status-ext-text: #1D4ED8;
+      --status-ext-border: #C7D7FE;
+
+      --shadow-sm: 0 1px 2px rgba(15, 59, 108, 0.06);
+      --shadow-md: 0 4px 12px rgba(15, 59, 108, 0.08);
+      --shadow-lg: 0 12px 28px rgba(15, 59, 108, 0.14);
+
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --container-max: 1280px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Pretendard', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button,
+    input {
+      font-family: inherit;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* KRDS Top Gov Banner */
+    .krds-masthead {
+      background-color: var(--navy-900);
+      color: #E2E8F0;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .krds-masthead-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 7px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .krds-flag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+    }
+
+    .krds-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #E11D48 50%, #2563EB 50%);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .krds-meta {
+      color: #CBD5E1;
+      font-size: 12px;
+    }
+
+    /* Main Header */
+    .site-header {
+      background: linear-gradient(135deg, var(--navy-800) 0%, #134780 65%, #18589E 100%);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--blue-600);
+      box-shadow: var(--shadow-md);
+    }
+
+    .header-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 28px 20px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand-emblem {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    }
+
+    .brand-kicker {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #BFDBFE;
+      letter-spacing: 0.04em;
+      margin-bottom: 3px;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .brand-subtitle {
+      margin: 5px 0 0;
+      font-size: 13.5px;
+      color: #DCE8F7;
+    }
+
+    .header-stats {
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-md);
+      padding: 10px 16px;
+      min-width: 110px;
+      text-align: left;
+      backdrop-filter: blur(4px);
+    }
+
+    .stat-box.primary {
+      background: rgba(30, 111, 217, 0.35);
+      border-color: rgba(147, 197, 253, 0.45);
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 11.5px;
+      color: #DBEAFE;
+      font-weight: 500;
+    }
+
+    .stat-value {
+      display: block;
+      font-size: 20px;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.3;
+      margin-top: 2px;
+    }
+
+    /* Main Container */
+    .main-container {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 24px 20px 56px;
+    }
+
+    /* Control Panel (Search & Filters) */
+    .control-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 22px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      flex: 1 1 360px;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      color: var(--navy-800);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-input {
+      width: 100%;
+      height: 46px;
+      padding: 0 80px 0 42px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      color: var(--text-primary);
+      background-color: var(--bg-subtle);
+      transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--blue-600);
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(30, 111, 217, 0.16);
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 42px;
+      background: #E2E8F0;
+      color: var(--text-secondary);
+      border: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear-btn.visible {
+      display: inline-flex;
+    }
+
+    .search-clear-btn:hover {
+      background: #CBD5E1;
+      color: var(--text-primary);
+    }
+
+    .search-shortcut {
+      position: absolute;
+      right: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: #FFFFFF;
+      border: 1px solid var(--border-default);
+      border-radius: 4px;
+      padding: 2px 6px;
+      pointer-events: none;
+    }
+
+    .view-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .status-select {
+      height: 46px;
+      padding: 0 12px;
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .status-select:focus {
+      outline: none;
+      border-color: var(--blue-600);
+      box-shadow: 0 0 0 3px rgba(30, 111, 217, 0.16);
+    }
+
+    .view-toggle {
+      display: inline-flex;
+      background: var(--bg-page);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 3px;
+      height: 46px;
+    }
+
+    .view-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 0 13px;
+      border-radius: 7px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .view-btn.active {
+      background: var(--navy-800);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Category Tabs */
+    .category-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-default);
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-default);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--blue-600);
+      color: var(--navy-800);
+      background: var(--blue-50);
+    }
+
+    .tab-btn.active {
+      background: var(--navy-800);
+      border-color: var(--navy-800);
+      color: #FFFFFF;
+    }
+
+    .tab-count {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: rgba(15, 59, 108, 0.08);
+      color: var(--navy-800);
+    }
+
+    .tab-btn.active .tab-count {
+      background: rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    /* Results Bar */
+    .results-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .results-summary {
+      font-size: 14px;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .results-summary strong {
+      color: var(--navy-800);
+      font-weight: 700;
+    }
+
+    .legend-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .legend-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    /* Category Section (Card Grid) */
+    .category-section {
+      margin-bottom: 28px;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 10px 14px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-default);
+      border-left: 4px solid var(--navy-800);
+      border-radius: var(--radius-sm);
+    }
+
+    .category-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .category-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--navy-800);
+    }
+
+    .category-base-route {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--blue-600);
+      background: var(--blue-50);
+      border: 1px solid #BFDBFE;
+      padding: 2px 8px;
+      border-radius: 5px;
+    }
+
+    .category-item-count {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* 3-Column Responsive Grid */
+    .route-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (max-width: 1024px) {
+      .route-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .route-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Route Card */
+    .route-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .route-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: #93C5FD;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-cat-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--blue-600);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .card-desc {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    /* Status Badge */
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .status-badge.normal {
+      background: var(--status-normal-bg);
+      color: var(--status-normal-text);
+      border-color: var(--status-normal-border);
+    }
+
+    .status-badge.wip {
+      background: var(--status-wip-bg);
+      color: var(--status-wip-text);
+      border-color: var(--status-wip-border);
+    }
+
+    .status-badge.external {
+      background: var(--status-ext-bg);
+      color: var(--status-ext-text);
+      border-color: var(--status-ext-border);
+    }
+
+    /* URL Path Copy Badge */
+    .route-path-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .route-badge-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      background: var(--bg-subtle);
+      border: 1px dashed #CBD5E1;
+      border-radius: var(--radius-sm);
+      color: var(--navy-800);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .route-badge-btn:hover {
+      background: var(--blue-50);
+      border-color: var(--blue-600);
+      border-style: solid;
+      color: var(--blue-600);
+    }
+
+    .route-badge-text {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .copy-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .route-badge-btn:hover .copy-hint {
+      color: var(--blue-600);
+    }
+
+    /* Card Footer */
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid #EEF2F6;
+    }
+
+    .dept-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .go-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      background: var(--navy-800);
+      color: #FFFFFF;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .go-btn:hover {
+      background: var(--blue-600);
+    }
+
+    .go-btn.external {
+      background: #FFFFFF;
+      color: var(--blue-600);
+      border: 1px solid var(--blue-600);
+    }
+
+    .go-btn.external:hover {
+      background: var(--blue-50);
+    }
+
+    /* Hierarchical Tree View */
+    .tree-container {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (max-width: 900px) {
+      .tree-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .tree-branch {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tree-branch-header {
+      background: var(--navy-800);
+      color: #FFFFFF;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tree-branch-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tree-branch-base {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #E0F2FE;
+    }
+
+    .tree-list {
+      list-style: none;
+      margin: 0;
+      padding: 12px 16px 14px;
+    }
+
+    .tree-item {
+      position: relative;
+      padding: 9px 0 9px 22px;
+      border-bottom: 1px solid #F1F5F9;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .tree-item:last-child {
+      border-bottom: none;
+    }
+
+    .tree-item::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 0;
+      bottom: 0;
+      width: 1.5px;
+      background: #CBD5E1;
+    }
+
+    .tree-item:last-child::before {
+      bottom: 50%;
+    }
+
+    .tree-item::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 50%;
+      width: 11px;
+      height: 1.5px;
+      background: #CBD5E1;
+    }
+
+    .tree-item-main {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tree-item-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .tree-path-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      color: var(--blue-600);
+      background: var(--blue-50);
+      border: 1px solid #BFDBFE;
+      border-radius: 4px;
+      padding: 2px 7px;
+      cursor: pointer;
+    }
+
+    .tree-path-chip:hover {
+      background: var(--blue-100);
+    }
+
+    .tree-item-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tree-go-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--navy-800);
+      padding: 4px 9px;
+      border-radius: 5px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      cursor: pointer;
+    }
+
+    .tree-go-link:hover {
+      border-color: var(--blue-600);
+      color: var(--blue-600);
+      background: var(--blue-50);
+    }
+
+    /* Empty State */
+    .empty-state {
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--text-secondary);
+    }
+
+    .empty-state h3 {
+      margin: 12px 0 6px;
+      color: var(--navy-800);
+      font-size: 17px;
+    }
+
+    .empty-state p {
+      margin: 0 0 16px;
+      font-size: 14px;
+    }
+
+    .reset-btn {
+      background: var(--navy-800);
+      color: #FFFFFF;
+      border: none;
+      padding: 9px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .reset-btn:hover {
+      background: var(--blue-600);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy-900);
+      color: #CBD5E1;
+      border-top: 3px solid var(--navy-700);
+      padding: 28px 20px;
+      font-size: 13.5px;
+    }
+
+    .footer-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-org {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .footer-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      line-height: 1.6;
+    }
+
+    .footer-info span strong {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .footer-copy {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #94A3B8;
+    }
+
+    .footer-right {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .footer-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #E2E8F0;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      .footer-right {
+        align-items: flex-start;
+      }
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(147, 197, 253, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Route Detail Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 38, 71, 0.52);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 950;
+      backdrop-filter: blur(2px);
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 500px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border-default);
+      overflow: hidden;
+    }
+
+    .modal-header {
+      background: var(--navy-800);
+      color: #FFFFFF;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-header h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .modal-close {
+      background: transparent;
+      border: none;
+      color: #CBD5E1;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 2px 6px;
+    }
+
+    .modal-close:hover {
+      color: #FFFFFF;
+    }
+
+    .modal-body {
+      padding: 20px;
+    }
+
+    .modal-breadcrumb {
+      font-size: 12.5px;
+      color: var(--blue-600);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .modal-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin: 0 0 16px;
+    }
+
+    .modal-meta-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 13px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .modal-meta-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-meta-key {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .modal-meta-val {
+      color: var(--text-primary);
+      font-weight: 600;
+      text-align: right;
+      word-break: break-all;
+    }
+
+    .modal-actions {
+      padding: 14px 20px 18px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      border-top: 1px solid var(--border-default);
+      background: #FAFCFF;
+    }
+
+    .btn-secondary {
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-page);
+    }
+
+    .btn-primary {
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background: var(--blue-600);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-800);
+    }
+  </style>
+</head>
+<body>
+  <!-- KRDS Top Masthead -->
+  <div class="krds-masthead">
+    <div class="krds-masthead-inner">
+      <div class="krds-flag">
+        <span class="krds-dot" aria-hidden="true"></span>
+        <span>이 누리집은 서울특별시 동대문구 공식 행정서비스 라우트 안내 인덱스입니다.</span>
+      </div>
+      <div class="krds-meta">KRDS 기반 디지털 정부서비스 표준 UI</div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18" />
+            <path d="M5 21V7l7-4 7 4v14" />
+            <path d="M9 21v-6h6v6" />
+            <path d="M9 10h.01" />
+            <path d="M15 10h.01" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-kicker">SEOUL DONGDAEMUN-GU OFFICE</div>
+          <h1 class="brand-title">동대문구청 홈페이지 라우트 인덱스</h1>
+          <p class="brand-subtitle">주요 행정 메뉴와 하위 페이지 URL 경로(Route)를 한눈에 검색하고 즉시 이동할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="header-stats" aria-label="전체 라우트 통계">
+        <div class="stat-box primary">
+          <span class="stat-label">전체 등록 라우트</span>
+          <span class="stat-value" id="totalRouteCount">0개</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">정상 운영</span>
+          <span class="stat-value" id="normalRouteCount">0개</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">개편·외부연계</span>
+          <span class="stat-value" id="otherRouteCount">0개</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+    <!-- Search & Filter Panel -->
+    <section class="control-panel" aria-label="라우트 검색 및 필터">
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+          </span>
+          <label for="searchInput" class="sr-only">페이지명, 카테고리 또는 URL 경로 검색</label>
+          <input
+            id="searchInput"
+            class="search-input"
+            type="text"
+            placeholder="페이지명, 카테고리, 또는 URL 경로(/civil/passport 등)로 즉시 검색..."
+            autocomplete="off"
+          />
+          <button type="button" id="clearSearchBtn" class="search-clear-btn" aria-label="검색어 지우기">×</button>
+          <span class="search-shortcut" aria-hidden="true">/</span>
+        </div>
+
+        <div class="view-controls">
+          <label for="statusFilter" class="sr-only">상태 필터</label>
+          <select id="statusFilter" class="status-select" aria-label="상태별 필터">
+            <option value="all">상태: 전체</option>
+            <option value="정상">상태: 정상</option>
+            <option value="개편중">상태: 개편중</option>
+            <option value="외부링크">상태: 외부링크</option>
+          </select>
+
+          <div class="view-toggle" role="group" aria-label="보기 방식 전환">
+            <button type="button" class="view-btn active" data-view="grid" aria-pressed="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+              </svg>
+              카드 그리드
+            </button>
+            <button type="button" class="view-btn" data-view="tree" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 3v12" />
+                <circle cx="18" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <path d="M18 9a9 9 0 0 1-9 9" />
+              </svg>
+              계층 트리
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <nav class="category-tabs" id="categoryTabs" aria-label="대분류 카테고리 필터"></nav>
+    </section>
+
+    <!-- Results Summary & Legend -->
+    <div class="results-bar">
+      <div class="results-summary" id="resultsSummary">
+        전체 <strong>0</strong>개의 경로가 표시되고 있습니다.
+      </div>
+      <div class="legend-group" aria-label="상태 범례">
+        <span class="legend-item"><span class="legend-dot" style="background:#067647;"></span>정상</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#B54708;"></span>개편중</span>
+        <span class="legend-item"><span class="legend-dot" style="background:#1D4ED8;"></span>외부링크</span>
+        <span>· URL 경로 클릭 시 클립보드 복사</span>
+      </div>
+    </div>
+
+    <!-- Route List Output -->
+    <section id="routeContainer" aria-live="polite"></section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-org">서울특별시 동대문구청</div>
+        <div class="footer-info">
+          <span><strong>청사 주소:</strong> 서울특별시 동대문구 천호대로 145 (용두동)</span>
+          <span><strong>대표전화:</strong> 02-2127-4114 (다산콜센터 120 연계)</span>
+        </div>
+        <div class="footer-copy">
+          Copyright © Dongdaemun-gu Office. All rights reserved.
+        </div>
+      </div>
+      <div class="footer-right">
+        <div class="footer-badge">대한민국 전자정부 표준프레임워크(KRDS) 스타일</div>
+        <div class="footer-badge">단축키: <strong>/</strong> 검색창 이동 · <strong>ESC</strong> 초기화</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toastMessage">경로가 복사되었습니다</span>
+  </div>
+
+  <!-- Route Preview / Navigation Modal -->
+  <div id="routeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modalTitle">페이지 경로 안내</h2>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="닫기">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-breadcrumb" id="modalBreadcrumb"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-meta-box">
+          <div class="modal-meta-row">
+            <span class="modal-meta-key">라우트 경로</span>
+            <span class="modal-meta-val" id="modalPath"></span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="modal-meta-key">운영 상태</span>
+            <span class="modal-meta-val" id="modalStatus"></span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="modal-meta-key">소관 부서</span>
+            <span class="modal-meta-val" id="modalDept"></span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="modal-meta-key">전체 URL</span>
+            <span class="modal-meta-val" id="modalFullUrl"></span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="modalCopyBtn">경로 복사</button>
+        <a id="modalExternalGo" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          페이지 열기
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORIES = [
+      { id: 'all', name: '전체보기', basePath: '/' },
+      { id: 'civil', name: '종합민원', basePath: '/civil' },
+      { id: 'admin', name: '행정정보', basePath: '/admin' },
+      { id: 'news', name: '구정소식', basePath: '/news' },
+      { id: 'sector', name: '분야별정보', basePath: '/sector' },
+      { id: 'dong', name: '동주민센터', basePath: '/dong' },
+      { id: 'org', name: '구의회/보건소', basePath: '/org' }
+    ];
+
+    const ROUTES = [
+      // 1. 종합민원 (/civil) - 7개
+      {
+        category: 'civil',
+        name: '민원안내',
+        path: '/civil/guide',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '일반 민원 접수 절차, 처리 기한 및 민원실 이용 시간 안내'
+      },
+      {
+        category: 'civil',
+        name: '여권발급',
+        path: '/civil/passport',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '여권 신규·재발급 구비서류, 수수료 및 야간 민원실 운영 안내'
+      },
+      {
+        category: 'civil',
+        name: '무인민원발급기',
+        path: '/civil/kiosk',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '구청·동주민센터·지하철역 무인민원발급기 위치 및 운영시간'
+      },
+      {
+        category: 'civil',
+        name: '분야별민원',
+        path: '/civil/category',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '건축, 위생, 자동차, 지적 등 분야별 민원 사무 편람'
+      },
+      {
+        category: 'civil',
+        name: '민원상담예약',
+        path: '/civil/reservation',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '세무·법률·건축 등 전문 민원 사전 방문 상담 예약 서비스'
+      },
+      {
+        category: 'civil',
+        name: '민원서식자료실',
+        path: '/civil/forms',
+        status: '정상',
+        dept: '민원여권과',
+        desc: '자주 사용하는 민원 신청서·위임장 서식 다운로드'
+      },
+      {
+        category: 'civil',
+        name: '지방세 안내·납부',
+        path: '/civil/tax',
+        status: '개편중',
+        dept: '세무1·2과',
+        desc: '재산세, 자동차세, 주민세 과세 기준 및 전자납부 안내'
+      },
+
+      // 2. 행정정보 (/admin) - 7개
+      {
+        category: 'admin',
+        name: '구청장실',
+        path: '/admin/mayor',
+        status: '정상',
+        dept: '기획예산과',
+        desc: '동대문구청장 인사말, 구정 비전 및 공약사항 추진 현황'
+      },
+      {
+        category: 'admin',
+        name: '조직도/직원안내',
+        path: '/admin/org',
+        status: '정상',
+        dept: '행정지원과',
+        desc: '국·과별 행정 조직도 및 담당자 업무·연락처 검색'
+      },
+      {
+        category: 'admin',
+        name: '청사안내',
+        path: '/admin/building',
+        status: '정상',
+        dept: '재무과',
+        desc: '동대문구청 층별 배치도, 찾아오시는 길 및 주차 안내'
+      },
+      {
+        category: 'admin',
+        name: '행정자료실',
+        path: '/admin/data',
+        status: '정상',
+        dept: '스마트도시과',
+        desc: '구정 백서, 주요 통계연보 및 정책 연구 보고서 열람'
+      },
+      {
+        category: 'admin',
+        name: '예산/결산',
+        path: '/admin/budget',
+        status: '정상',
+        dept: '기획예산과',
+        desc: '연도별 세입·세출 예산서, 결산서 및 주민참여예산 공개'
+      },
+      {
+        category: 'admin',
+        name: '정보공개청구',
+        path: '/admin/disclosure',
+        status: '정상',
+        dept: '행정지원과',
+        desc: '사전정보공표 목록 및 공공데이터 개방 현황 안내'
+      },
+      {
+        category: 'admin',
+        name: '자치법규/조례',
+        path: '/admin/ordinance',
+        status: '정상',
+        dept: '기획예산과',
+        desc: '동대문구 조례·규칙 제개정 현황 및 입법예고'
+      },
+
+      // 3. 구정소식 (/news) - 6개
+      {
+        category: 'news',
+        name: '공지사항',
+        path: '/news/notice',
+        status: '정상',
+        dept: '홍보담당관',
+        desc: '동대문구 주요 행정 안내 및 주민 생활 밀착 소식'
+      },
+      {
+        category: 'news',
+        name: '고시/공고',
+        path: '/news/announcement',
+        status: '정상',
+        dept: '홍보담당관',
+        desc: '행정처분, 도시계획 열람, 입찰 등 법정 고시·공고'
+      },
+      {
+        category: 'news',
+        name: '동대문구보',
+        path: '/news/newsletter',
+        status: '정상',
+        dept: '홍보담당관',
+        desc: '동대문구 공식 소식지 웹진 및 PDF 아카이브'
+      },
+      {
+        category: 'news',
+        name: '보도자료',
+        path: '/news/press',
+        status: '정상',
+        dept: '홍보담당관',
+        desc: '언론 배포 구정 주요 정책 및 행사 보도자료'
+      },
+      {
+        category: 'news',
+        name: '채용공고',
+        path: '/news/recruit',
+        status: '정상',
+        dept: '행정지원과',
+        desc: '공무직, 기간제 근로자 및 임기제 공무원 채용 안내'
+      },
+      {
+        category: 'news',
+        name: '구정행사/모집',
+        path: '/news/events',
+        status: '개편중',
+        dept: '홍보담당관',
+        desc: '구민 참여 프로그램, 강좌 및 문화행사 통합 신청'
+      },
+
+      // 4. 분야별정보 (/sector) - 8개
+      {
+        category: 'sector',
+        name: '복지/어르신',
+        path: '/sector/welfare',
+        status: '정상',
+        dept: '복지정책과',
+        desc: '기초생활보장, 어르신 돌봄, 장애인·보육 복지 지원 안내'
+      },
+      {
+        category: 'sector',
+        name: '일자리/경제',
+        path: '/sector/economy',
+        status: '정상',
+        dept: '일자리청년과',
+        desc: '동대문구 일자리센터, 소상공인 지원 및 동대문사랑상품권'
+      },
+      {
+        category: 'sector',
+        name: '도시/주택/재개발',
+        path: '/sector/urban',
+        status: '정상',
+        dept: '도시계획과',
+        desc: '청량리·이문·휘경 재정비촉진지구 및 정비사업 추진 현황'
+      },
+      {
+        category: 'sector',
+        name: '교통/주차',
+        path: '/sector/traffic',
+        status: '정상',
+        dept: '교통행정과',
+        desc: '거주자우선주차, 공영주차장 안내 및 주정차 단속 이의신청'
+      },
+      {
+        category: 'sector',
+        name: '청소/환경',
+        path: '/sector/environment',
+        status: '정상',
+        dept: '청소행정과',
+        desc: '대형폐기물 배출 신고, 재활용 분리수거 및 미세먼지 대응'
+      },
+      {
+        category: 'sector',
+        name: '문화/관광(약령시 등)',
+        path: '/sector/culture',
+        status: '정상',
+        dept: '문화관광과',
+        desc: '서울약령시 한방진흥센터, 배봉산 둘레길 및 지역 축제 안내'
+      },
+      {
+        category: 'sector',
+        name: '교육/평생학습',
+        path: '/sector/education',
+        status: '정상',
+        dept: '교육지원과',
+        desc: '동대문구 평생학습관 강좌 및 교육경비·장학사업 안내'
+      },
+      {
+        category: 'sector',
+        name: '안전/재난',
+        path: '/sector/safety',
+        status: '개편중',
+        dept: '안전재난과',
+        desc: '풍수해·한파 대피소, 구민안전보험 및 CCTV 통합관제 안내'
+      },
+
+      // 5. 동주민센터 (/dong) - 9개
+      {
+        category: 'dong',
+        name: '용신동',
+        path: '/dong/yongsin',
+        status: '정상',
+        dept: '용신동주민센터',
+        desc: '용두동·신설동 관할 동주민센터 안내, 자치회관 프로그램'
+      },
+      {
+        category: 'dong',
+        name: '제기동',
+        path: '/dong/jegi',
+        status: '정상',
+        dept: '제기동주민센터',
+        desc: '제기동 주민센터 위치, 민원 안내 및 지역 커뮤니티 소식'
+      },
+      {
+        category: 'dong',
+        name: '전농1·2동',
+        path: '/dong/jeonnong',
+        status: '정상',
+        dept: '전농동주민센터',
+        desc: '전농1동·전농2동 행정복지센터 안내 및 주민자치 프로그램'
+      },
+      {
+        category: 'dong',
+        name: '답십리1·2동',
+        path: '/dong/dapsimni',
+        status: '정상',
+        dept: '답십리동주민센터',
+        desc: '답십리1동·답십리2동 주민센터 민원 및 복지상담 안내'
+      },
+      {
+        category: 'dong',
+        name: '장안1·2동',
+        path: '/dong/jangan',
+        status: '정상',
+        dept: '장안동주민센터',
+        desc: '장안1동·장안2동 주민센터 위치 및 자치회관 강좌 안내'
+      },
+      {
+        category: 'dong',
+        name: '청량리동',
+        path: '/dong/cheongnyangni',
+        status: '정상',
+        dept: '청량리동주민센터',
+        desc: '청량리동 주민센터 행정 안내 및 지역 특화사업 소개'
+      },
+      {
+        category: 'dong',
+        name: '회기동',
+        path: '/dong/hoegi',
+        status: '정상',
+        dept: '회기동주민센터',
+        desc: '회기동 주민센터 민원 업무 및 대학가 청년·주민 소통 안내'
+      },
+      {
+        category: 'dong',
+        name: '휘경1·2동',
+        path: '/dong/hwigyeong',
+        status: '정상',
+        dept: '휘경동주민센터',
+        desc: '휘경1동·휘경2동 주민센터 안내 및 생활밀착형 행정 서비스'
+      },
+      {
+        category: 'dong',
+        name: '이문1·2동',
+        path: '/dong/imun',
+        status: '정상',
+        dept: '이문동주민센터',
+        desc: '이문1동·이문2동 주민센터 안내 및 주민자치위원회 소식'
+      },
+
+      // 6. 유관기관 / 구의회·보건소 (/org) - 5개
+      {
+        category: 'org',
+        name: '동대문구의회',
+        path: '/org/council',
+        status: '외부링크',
+        dept: '의회사무국',
+        desc: '의회 본회의 생중계, 의안정보 및 구의원 의정활동 안내',
+        externalUrl: 'https://council.ddm.go.kr'
+      },
+      {
+        category: 'org',
+        name: '동대문구보건소',
+        path: '/org/health',
+        status: '정상',
+        dept: '보건소',
+        desc: '예방접종, 건강검진, 보건증 발급 및 모자보건 사업 안내'
+      },
+      {
+        category: 'org',
+        name: '동대문구시설관리공단',
+        path: '/org/fmc',
+        status: '외부링크',
+        dept: '시설관리공단',
+        desc: '구민체육센터, 공영주차장, 도서관 등 공공시설 통합 예약',
+        externalUrl: 'https://www.dfmc.kr'
+      },
+      {
+        category: 'org',
+        name: '동대문문화재단',
+        path: '/org/art',
+        status: '외부링크',
+        dept: '동대문문화재단',
+        desc: '선농단역사문화관, 답십리영화미디어아트센터 및 공연 전시',
+        externalUrl: 'https://www.ddmac.or.kr'
+      },
+      {
+        category: 'org',
+        name: '동대문구치매안심센터',
+        path: '/org/dementia',
+        status: '외부링크',
+        dept: '치매안심센터',
+        desc: '어르신 치매 조기검진, 예방 프로그램 및 가족 지원 서비스',
+        externalUrl: 'https://dongdaemun.nid.or.kr'
+      }
+    ];
+
+    const state = {
+      query: '',
+      category: 'all',
+      status: 'all',
+      view: 'grid'
+    };
+
+    const els = {
+      totalRouteCount: document.getElementById('totalRouteCount'),
+      normalRouteCount: document.getElementById('normalRouteCount'),
+      otherRouteCount: document.getElementById('otherRouteCount'),
+      searchInput: document.getElementById('searchInput'),
+      clearSearchBtn: document.getElementById('clearSearchBtn'),
+      statusFilter: document.getElementById('statusFilter'),
+      categoryTabs: document.getElementById('categoryTabs'),
+      resultsSummary: document.getElementById('resultsSummary'),
+      routeContainer: document.getElementById('routeContainer'),
+      viewBtns: document.querySelectorAll('.view-btn'),
+      toast: document.getElementById('toast'),
+      toastMessage: document.getElementById('toastMessage'),
+      modal: document.getElementById('routeModal'),
+      modalTitle: document.getElementById('modalTitle'),
+      modalBreadcrumb: document.getElementById('modalBreadcrumb'),
+      modalDesc: document.getElementById('modalDesc'),
+      modalPath: document.getElementById('modalPath'),
+      modalStatus: document.getElementById('modalStatus'),
+      modalDept: document.getElementById('modalDept'),
+      modalFullUrl: document.getElementById('modalFullUrl'),
+      modalCopyBtn: document.getElementById('modalCopyBtn'),
+      modalExternalGo: document.getElementById('modalExternalGo'),
+      modalCloseBtn: document.getElementById('modalCloseBtn')
+    };
+
+    let toastTimer = null;
+    let activeModalRoute = null;
+
+    function getCategoryMeta(catId) {
+      return CATEGORIES.find((c) => c.id === catId) || CATEGORIES[0];
+    }
+
+    function getStatusClass(status) {
+      if (status === '정상') return 'normal';
+      if (status === '개편중') return 'wip';
+      return 'external';
+    }
+
+    function updateHeaderStats() {
+      const total = ROUTES.length;
+      const normal = ROUTES.filter((r) => r.status === '정상').length;
+      const other = total - normal;
+      els.totalRouteCount.textContent = `${total}개`;
+      els.normalRouteCount.textContent = `${normal}개`;
+      els.otherRouteCount.textContent = `${other}개`;
+    }
+
+    function renderCategoryTabs() {
+      els.categoryTabs.innerHTML = '';
+      CATEGORIES.forEach((cat) => {
+        const count =
+          cat.id === 'all'
+            ? ROUTES.length
+            : ROUTES.filter((r) => r.category === cat.id).length;
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `tab-btn${state.category === cat.id ? ' active' : ''}`;
+        btn.dataset.category = cat.id;
+        btn.innerHTML = `
+          <span>${cat.name}</span>
+          <span class="tab-count">${count}</span>
+        `;
+        btn.addEventListener('click', () => {
+          state.category = cat.id;
+          renderCategoryTabs();
+          renderRoutes();
+        });
+        els.categoryTabs.appendChild(btn);
+      });
+    }
+
+    function getFilteredRoutes() {
+      const q = state.query.trim().toLowerCase();
+      return ROUTES.filter((route) => {
+        if (state.category !== 'all' && route.category !== state.category) {
+          return false;
+        }
+        if (state.status !== 'all' && route.status !== state.status) {
+          return false;
+        }
+        if (!q) return true;
+
+        const catName = getCategoryMeta(route.category).name.toLowerCase();
+        return (
+          route.name.toLowerCase().includes(q) ||
+          route.path.toLowerCase().includes(q) ||
+          route.dept.toLowerCase().includes(q) ||
+          route.desc.toLowerCase().includes(q) ||
+          catName.includes(q)
+        );
+      });
+    }
+
+    function showToast(message) {
+      els.toastMessage.textContent = message;
+      els.toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        els.toast.classList.remove('show');
+      }, 2200);
+    }
+
+    async function copyRoutePath(path) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(path);
+        } else {
+          const temp = document.createElement('textarea');
+          temp.value = path;
+          temp.style.position = 'fixed';
+          temp.style.opacity = '0';
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+        }
+        showToast(`경로가 복사되었습니다 (${path})`);
+      } catch (err) {
+        showToast('경로가 복사되었습니다');
+      }
+    }
+
+    function openRouteModal(route) {
+      activeModalRoute = route;
+      const cat = getCategoryMeta(route.category);
+      const targetUrl = route.externalUrl || `https://www.ddm.go.kr${route.path}`;
+
+      els.modalTitle.textContent = route.name;
+      els.modalBreadcrumb.textContent = `홈 > ${cat.name} (${cat.basePath}) > ${route.name}`;
+      els.modalDesc.textContent = route.desc;
+      els.modalPath.textContent = route.path;
+      els.modalStatus.textContent = route.status;
+      els.modalDept.textContent = route.dept;
+      els.modalFullUrl.textContent = targetUrl;
+      els.modalExternalGo.href = targetUrl;
+      els.modal.classList.add('open');
+    }
+
+    function closeRouteModal() {
+      els.modal.classList.remove('open');
+      activeModalRoute = null;
+    }
+
+    function createCardElement(route) {
+      const cat = getCategoryMeta(route.category);
+      const statusCls = getStatusClass(route.status);
+      const isExternal = route.status === '외부링크';
+
+      const card = document.createElement('article');
+      card.className = 'route-card';
+      card.innerHTML = `
+        <div>
+          <div class="card-top">
+            <div>
+              <span class="card-cat-label">${cat.name}</span>
+              <h3 class="card-title">${route.name}</h3>
+            </div>
+            <span class="status-badge ${statusCls}">${route.status}</span>
+          </div>
+          <p class="card-desc">${route.desc}</p>
+        </div>
+
+        <div>
+          <div class="route-path-row">
+            <button type="button" class="route-badge-btn" title="클릭하여 경로 복사">
+              <span class="route-badge-text">${route.path}</span>
+              <span class="copy-hint">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                  <rect x="9" y="9" width="13" height="13" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                복사
+              </span>
+            </button>
+          </div>
+          <div class="card-footer">
+            <span class="dept-text" title="소관부서: ${route.dept}">소관: ${route.dept}</span>
+            <button type="button" class="go-btn${isExternal ? ' external' : ''}">
+              ${isExternal ? '외부이동' : '바로가기'}
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
+                ${
+                  isExternal
+                    ? '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>'
+                    : '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>'
+                }
+              </svg>
+            </button>
+          </div>
+        </div>
+      `;
+
+      card.querySelector('.route-badge-btn').addEventListener('click', () => {
+        copyRoutePath(route.path);
+      });
+
+      card.querySelector('.go-btn').addEventListener('click', () => {
+        openRouteModal(route);
+      });
+
+      return card;
+    }
+
+    function renderGridView(filtered) {
+      const groups = CATEGORIES.filter((c) => c.id !== 'all');
+      const fragment = document.createDocumentFragment();
+
+      groups.forEach((cat) => {
+        const items = filtered.filter((r) => r.category === cat.id);
+        if (items.length === 0) return;
+
+        const section = document.createElement('section');
+        section.className = 'category-section';
+
+        const header = document.createElement('div');
+        header.className = 'category-header';
+        header.innerHTML = `
+          <div class="category-title-wrap">
+            <h2 class="category-title">${cat.name}</h2>
+            <span class="category-base-route">${cat.basePath}</span>
+          </div>
+          <span class="category-item-count">${items.length}개 경로</span>
+        `;
+
+        const grid = document.createElement('div');
+        grid.className = 'route-grid';
+        items.forEach((item) => {
+          grid.appendChild(createCardElement(item));
+        });
+
+        section.appendChild(header);
+        section.appendChild(grid);
+        fragment.appendChild(section);
+      });
+
+      els.routeContainer.appendChild(fragment);
+    }
+
+    function renderTreeView(filtered) {
+      const groups = CATEGORIES.filter((c) => c.id !== 'all');
+      const container = document.createElement('div');
+      container.className = 'tree-container';
+
+      groups.forEach((cat) => {
+        const items = filtered.filter((r) => r.category === cat.id);
+        if (items.length === 0) return;
+
+        const branch = document.createElement('section');
+        branch.className = 'tree-branch';
+        branch.innerHTML = `
+          <div class="tree-branch-header">
+            <h2 class="tree-branch-title">
+              <span>${cat.name}</span>
+              <span class="tree-branch-base">${cat.basePath}</span>
+            </h2>
+            <span style="font-size:12px; color:#DBEAFE;">${items.length}개</span>
+          </div>
+        `;
+
+        const ul = document.createElement('ul');
+        ul.className = 'tree-list';
+
+        items.forEach((item) => {
+          const li = document.createElement('li');
+          li.className = 'tree-item';
+          const statusCls = getStatusClass(item.status);
+          li.innerHTML = `
+            <div class="tree-item-main">
+              <span class="tree-item-name">${item.name}</span>
+              <button type="button" class="tree-path-chip" title="클릭하여 경로 복사">${item.path}</button>
+            </div>
+            <div class="tree-item-actions">
+              <span class="status-badge ${statusCls}">${item.status}</span>
+              <button type="button" class="tree-go-link">바로가기</button>
+            </div>
+          `;
+          li.querySelector('.tree-path-chip').addEventListener('click', () => copyRoutePath(item.path));
+          li.querySelector('.tree-go-link').addEventListener('click', () => openRouteModal(item));
+          ul.appendChild(li);
+        });
+
+        branch.appendChild(ul);
+        container.appendChild(branch);
+      });
+
+      els.routeContainer.appendChild(container);
+    }
+
+    function renderRoutes() {
+      const filtered = getFilteredRoutes();
+      els.routeContainer.innerHTML = '';
+
+      const catMeta = getCategoryMeta(state.category);
+      const scopeLabel = state.category === 'all' ? '전체' : catMeta.name;
+      els.resultsSummary.innerHTML = `
+        <strong>${scopeLabel}</strong> 기준 총 <strong>${filtered.length}</strong>개의 경로가 검색되었습니다.
+      `;
+
+      if (filtered.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.innerHTML = `
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.8">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <h3>일치하는 라우트 경로가 없습니다</h3>
+          <p>검색어나 카테고리·상태 필터 조건을 다시 확인해 주세요.</p>
+          <button type="button" class="reset-btn" id="resetFiltersBtn">필터 초기화</button>
+        `;
+        els.routeContainer.appendChild(empty);
+        document.getElementById('resetFiltersBtn').addEventListener('click', resetAllFilters);
+        return;
+      }
+
+      if (state.view === 'grid') {
+        renderGridView(filtered);
+      } else {
+        renderTreeView(filtered);
+      }
+    }
+
+    function resetAllFilters() {
+      state.query = '';
+      state.category = 'all';
+      state.status = 'all';
+      els.searchInput.value = '';
+      els.statusFilter.value = 'all';
+      els.clearSearchBtn.classList.remove('visible');
+      renderCategoryTabs();
+      renderRoutes();
+    }
+
+    function bindEvents() {
+      els.searchInput.addEventListener('input', (e) => {
+        state.query = e.target.value;
+        els.clearSearchBtn.classList.toggle('visible', state.query.length > 0);
+        renderRoutes();
+      });
+
+      els.clearSearchBtn.addEventListener('click', () => {
+        state.query = '';
+        els.searchInput.value = '';
+        els.clearSearchBtn.classList.remove('visible');
+        els.searchInput.focus();
+        renderRoutes();
+      });
+
+      els.statusFilter.addEventListener('change', (e) => {
+        state.status = e.target.value;
+        renderRoutes();
+      });
+
+      els.viewBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.view = btn.dataset.view;
+          els.viewBtns.forEach((b) => {
+            const active = b.dataset.view === state.view;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-pressed', String(active));
+          });
+          renderRoutes();
+        });
+      });
+
+      els.modalCloseBtn.addEventListener('click', closeRouteModal);
+      els.modal.addEventListener('click', (e) => {
+        if (e.target === els.modal) closeRouteModal();
+      });
+
+      els.modalCopyBtn.addEventListener('click', () => {
+        if (activeModalRoute) {
+          copyRoutePath(activeModalRoute.path);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement !== els.searchInput && !els.modal.classList.contains('open')) {
+          e.preventDefault();
+          els.searchInput.focus();
+        } else if (e.key === 'Escape') {
+          if (els.modal.classList.contains('open')) {
+            closeRouteModal();
+          } else if (state.query || state.category !== 'all' || state.status !== 'all') {
+            resetAllFilters();
+          }
+        }
+      });
+    }
+
+    updateHeaderStats();
+    renderCategoryTabs();
+    bindEvents();
+    renderRoutes();
+  </script>
+</body>
+</html>
